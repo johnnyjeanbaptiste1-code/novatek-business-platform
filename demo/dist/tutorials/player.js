@@ -1,0 +1,24 @@
+const copy={
+ es:{title:'Su recorrido de NovaTek · 5 minutos',intro:'Siga el espacio de trabajo completo, el cursor animado y la narración paso a paso. Elija un capítulo o comience desde el principio.',note:'Tutorial de cinco minutos · Datos ficticios. Algunas pantallas pueden cambiar. El audio comienza al pulsar Reproducir.',back:'← Volver al espacio de trabajo',languageLabel:'Idioma del vídeo',download:'Descargar vídeo',script:'Guía escrita',transcriptTitle:'Transcripción paso a paso',chapters:'Ir a un paso',credit:'Créditos de las voces',error:'No se pudo cargar el vídeo. Vuelva a conectarse o descargue el vídeo.'},
+ en:{title:'Your NovaTek walkthrough · 5 minutes',intro:'Follow the full workspace, animated pointer and step-by-step voiceover. Choose a chapter or watch from the beginning.',note:'Five-minute narrated tutorial · Fictional demo records. Some screens may differ as the platform evolves. Audio starts when you press Play.',back:'← Back to workspace',languageLabel:'Video language',download:'Download video',script:'Written walkthrough',transcriptTitle:'Step-by-step transcript',chapters:'Jump to a step',credit:'Voice credits',error:'The video could not load. Reconnect or use Download video.'},
+ fr:{title:'Votre visite guidée de NovaTek · 5 minutes',intro:'Suivez l’espace de travail complet, le pointeur animé et la narration étape par étape. Choisissez une étape ou regardez depuis le début.',note:'Tutoriel de cinq minutes avec narration · Données fictives. Certains écrans peuvent évoluer. Le son démarre lorsque vous appuyez sur Lecture.',back:'← Retour à l’espace de travail',languageLabel:'Langue de la vidéo',download:'Télécharger la vidéo',script:'Guide écrit',transcriptTitle:'Transcription étape par étape',chapters:'Aller à une étape',credit:'Crédits des voix',error:'Impossible de charger la vidéo. Reconnectez-vous ou téléchargez-la.'},
+};
+const params=new URLSearchParams(location.search),picker=document.getElementById('language'),video=document.getElementById('video');let content={},loadId=0,videoUrl;
+function render(){
+ const lang=picker.value,c=copy[lang];document.documentElement.lang=lang;document.title='NovaTek · '+c.title;
+ for(const id of ['title','intro','note','back','languageLabel','download','script','transcriptTitle'])document.getElementById(id).textContent=c[id];
+ video.pause();video.removeAttribute('poster');video.replaceChildren();video.removeAttribute('src');const thisLoad=++loadId;
+ const track=document.createElement('track');Object.assign(track,{kind:'captions',label:picker.selectedOptions[0].textContent,srclang:lang,src:`NovaTek-5min-${lang.toUpperCase()}.vtt`,default:true});video.append(track);
+ fetch(`NovaTek-5min-${lang.toUpperCase()}.mp4`).then(r=>{if(!r.ok)throw Error();return r.blob();}).then(blob=>{if(thisLoad!==loadId)return;if(videoUrl)URL.revokeObjectURL(videoUrl);videoUrl=URL.createObjectURL(new Blob([blob],{type:'video/mp4'}));video.src=videoUrl;video.load();}).catch(()=>{if(thisLoad===loadId)document.getElementById('note').textContent=c.error;});
+ document.getElementById('download').href=`NovaTek-5min-${lang.toUpperCase()}.mp4`;document.getElementById('script').href=`NovaTek-5min-${lang.toUpperCase()}-script.txt`;
+ const back=new URLSearchParams({view:params.get('return')||'Today'});if(params.get('demo')==='1')back.set('demo','1');document.getElementById('back').href='/?'+back;
+ const nav=document.getElementById('chapters');nav.setAttribute('aria-label',c.chapters);nav.replaceChildren();
+ for(const scene of content[lang]||[]){const b=document.createElement('button');b.type='button';b.disabled=true;b.textContent=`${Math.floor(scene.start/60)}:${String(Math.floor(scene.start%60)).padStart(2,'0')} · ${scene.title}`;b.onclick=()=>{video.currentTime=scene.start;video.play().catch(()=>{});};nav.append(b);}
+ document.getElementById('transcript').textContent=(content[lang]||[]).map((s,i)=>`${i+1}. ${s.title}\n${s.text}`).join('\n\n');
+ let credit=document.getElementById('voice-credit');if(!credit){credit=document.createElement('a');credit.id='voice-credit';document.querySelector('article').append(credit);}credit.href='voice-credits-5min.txt';credit.textContent=c.credit;
+ const next=new URL(location.href);next.searchParams.set('lang',lang);history.replaceState(null,'',next);
+}
+picker.value=copy[params.get('lang')]?params.get('lang'):'en';
+picker.onchange=render;video.addEventListener('error',()=>{document.getElementById('note').textContent=copy[picker.value].error;});
+video.addEventListener('loadedmetadata',()=>{document.querySelectorAll('#chapters button').forEach(b=>b.disabled=false);});
+fetch('chapters-5min.json').then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{content=data;render();}).catch(()=>{render();document.getElementById('note').textContent=copy[picker.value].error;});

@@ -1,0 +1,1 @@
+import fs from 'node:fs';import vm from 'node:vm';const w={};vm.runInNewContext(fs.readFileSync('dist/workflow-language.js','utf8').split('(()=>{let lang=')[0],{window:w});const pending=JSON.parse(fs.readFileSync('localization/pending.json'));console.log(JSON.stringify(pending.filter(s=>w.nvTranslate(s,'fr')===s),null,2));

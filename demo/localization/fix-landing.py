@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('dist/landing/landing.js');s=p.read_text();start=s.index('const textNodes=');s=s[:start]+"window.nvUiDictionary=Object.assign(window.nvUiDictionary||{},translations);\ndocument.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('.workspace-menu').open=false});document.addEventListener('click',e=>{if(!e.target.closest('.workspace-menu'))document.querySelector('.workspace-menu').open=false});\n";p.write_text(s)
+p=Path('dist/landing/index.html');s=p.read_text().replace('<script src="landing.js"></script>','<script src="landing.js"></script><script src="../workflow-language.js"></script>');p.write_text(s)
+p=Path('dist/workflow-language.js');s=p.read_text().replace("window.nvUiDictionary={","window.nvUiDictionary=Object.assign(window.nvUiDictionary||{}, {") if False else p.read_text();print(s[:120]);

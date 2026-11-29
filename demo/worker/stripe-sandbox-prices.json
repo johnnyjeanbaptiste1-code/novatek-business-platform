@@ -1,0 +1,157 @@
+{
+  "mode": "sandbox",
+  "account": "acct_1UEqbHPIBcPV4qmt",
+  "checkoutConnected": false,
+  "prices": [
+    {
+      "id": "price_1UJOlvPIBcPV4qmtjghEooQz",
+      "lookupKey": "novatek_starter_month_v2",
+      "product": "novatek_starter_v1",
+      "currency": "usd",
+      "amount": 3900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJOm8PIBcPV4qmtdQ2Zr9oM",
+      "lookupKey": "novatek_starter_year_v2",
+      "product": "novatek_starter_v1",
+      "currency": "usd",
+      "amount": 39000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJOnGPIBcPV4qmtboCoAzAu",
+      "lookupKey": "novatek_growth_month_v2",
+      "product": "novatek_growth_v1",
+      "currency": "usd",
+      "amount": 7900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJOnXPIBcPV4qmt1Ng8xjCf",
+      "lookupKey": "novatek_growth_year_v2",
+      "product": "novatek_growth_v1",
+      "currency": "usd",
+      "amount": 79000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJOncPIBcPV4qmtP8UOQfNA",
+      "lookupKey": "novatek_business_month_v2",
+      "product": "novatek_business_v1",
+      "currency": "usd",
+      "amount": 13900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJOnhPIBcPV4qmtgAgygc78",
+      "lookupKey": "novatek_business_year_v2",
+      "product": "novatek_business_v1",
+      "currency": "usd",
+      "amount": 139000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJOnmPIBcPV4qmtZ0GUdt6h",
+      "lookupKey": "novatek_team_month_v2",
+      "product": "novatek_team_v1",
+      "currency": "usd",
+      "amount": 24900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJOnrPIBcPV4qmtvxMjzcGP",
+      "lookupKey": "novatek_team_year_v2",
+      "product": "novatek_team_v1",
+      "currency": "usd",
+      "amount": 249000,
+      "interval": "year"
+    }
+  ],
+  "pricingUpdatePending": false,
+  "requestedLaunchPrices": {
+    "starter": {
+      "month": 3900,
+      "year": 39000
+    },
+    "growth": {
+      "month": 7900,
+      "year": 79000
+    },
+    "business": {
+      "month": 13900,
+      "year": 139000
+    },
+    "team": {
+      "month": 24900,
+      "year": 249000
+    }
+  },
+  "legacyPrices": [
+    {
+      "id": "price_1UJ0grPIBcPV4qmtw0SsPPqm",
+      "lookupKey": "novatek_starter_month_v1",
+      "product": "novatek_starter_v1",
+      "currency": "usd",
+      "amount": 2900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJ0h8PIBcPV4qmtvGmfA6nQ",
+      "lookupKey": "novatek_starter_year_v1",
+      "product": "novatek_starter_v1",
+      "currency": "usd",
+      "amount": 29000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJ0hBPIBcPV4qmtP5wkFuB2",
+      "lookupKey": "novatek_growth_month_v1",
+      "product": "novatek_growth_v1",
+      "currency": "usd",
+      "amount": 5900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJ0hEPIBcPV4qmt0jHDFx4W",
+      "lookupKey": "novatek_growth_year_v1",
+      "product": "novatek_growth_v1",
+      "currency": "usd",
+      "amount": 59000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJ0hIPIBcPV4qmtRQGoS6Ef",
+      "lookupKey": "novatek_business_month_v1",
+      "product": "novatek_business_v1",
+      "currency": "usd",
+      "amount": 9900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJ0hMPIBcPV4qmt0OAgwpm5",
+      "lookupKey": "novatek_business_year_v1",
+      "product": "novatek_business_v1",
+      "currency": "usd",
+      "amount": 99000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UJBixPIBcPV4qmtJVo1JYml",
+      "lookupKey": "novatek_team_month_v1",
+      "product": "novatek_team_v1",
+      "currency": "usd",
+      "amount": 17900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UJBjBPIBcPV4qmtk32S16P7",
+      "lookupKey": "novatek_team_year_v1",
+      "product": "novatek_team_v1",
+      "currency": "usd",
+      "amount": 179000,
+      "interval": "year"
+    }
+  ],
+  "priceVersion": "v2"
+}

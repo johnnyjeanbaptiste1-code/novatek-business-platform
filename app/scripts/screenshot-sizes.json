@@ -1,0 +1,42 @@
+{
+  "clients": {
+    "width": 1897,
+    "height": 860
+  },
+  "languages": {
+    "width": 1897,
+    "height": 860
+  },
+  "messages": {
+    "width": 1897,
+    "height": 860
+  },
+  "offline": {
+    "width": 1897,
+    "height": 860
+  },
+  "payments": {
+    "width": 1897,
+    "height": 860
+  },
+  "plans": {
+    "width": 1897,
+    "height": 860
+  },
+  "pos": {
+    "width": 1897,
+    "height": 860
+  },
+  "products": {
+    "width": 1897,
+    "height": 860
+  },
+  "quotes": {
+    "width": 1897,
+    "height": 860
+  },
+  "workspace": {
+    "width": 1897,
+    "height": 860
+  }
+}

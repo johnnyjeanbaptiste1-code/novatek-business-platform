@@ -1,0 +1,7 @@
+from pathlib import Path
+p=Path('dist/workspace-entry.js');s=p.read_text().replace("'next-step.js','app.js'","'next-step.js','guardian-model.js','guardian.js','app.js'");p.write_text(s)
+p=Path('dist/app.js');s=p.read_text().replace("['Today','Clients','Work','Money','Dashboard'","['Today','Business Guardian','Clients','Work','Money','Dashboard'").replace("const renderers={Today:nextStepPage,","const renderers={'Business Guardian':guardianView,Today:nextStepPage,").replace("if(['Today','Work'","if(['Business Guardian','Today','Work'").replace("function aiReply(q){q=q.toLowerCase();","function aiReply(q){if(guardianIntent(q))return guardianTextAnswer(q);q=q.toLowerCase();").replace("function daily(){modal(","function daily(){navigate('Business Guardian');return;modal(")
+s=s.replace("function assistant(){return head('AI assistant','Your team of business assistants. Demo responses use workspace data.')","function assistant(){return head('AI assistant','Your team of business assistants. Demo responses use workspace data.',`<button data-nav=\"Business Guardian\">${t('Open Business Guardian')}</button>`)")
+p.write_text(s)
+p=Path('dist/sw.js');s=p.read_text().replace("'./next-step.js'","'./next-step.js','./guardian-model.js','./guardian.js'").replace('novatek-shell-v29','novatek-shell-v30');p.write_text(s)
+p=Path('dist/offline.js');s=p.read_text().replace('novatek-shell-v29','novatek-shell-v30');p.write_text(s)

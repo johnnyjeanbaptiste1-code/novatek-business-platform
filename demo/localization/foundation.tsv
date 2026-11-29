@@ -1,0 +1,87 @@
+Bank reconciliation|Rapprochement bancaire|Rekonsilyasyon labank|Conciliación bancaria
+Reconcile bank statement|Rapprocher un relevé bancaire|Rekonsilye relve labank|Conciliar extracto bancario
+Match statement lines to recorded receipts and expenses.|Associez les lignes du relevé aux encaissements et dépenses enregistrés.|Asosye liy relve a ak lajan resevwa ak depans ki anrejistre.|Vincule las líneas del extracto con cobros y gastos registrados.
+Add bank account|Ajouter un compte bancaire|Ajoute kont labank|Añadir cuenta bancaria
+Account nickname|Nom du compte|Non kont lan|Nombre de la cuenta
+Import statement CSV|Importer un relevé CSV|Enpòte relve CSV|Importar extracto CSV
+Statement|Relevé|Relve|Extracto
+Choose a statement|Choisir un relevé|Chwazi yon relve|Elegir extracto
+Matched net movement|Mouvement net rapproché|Mouvman nèt ki matche|Movimiento neto conciliado
+Difference|Écart|Diferans|Diferencia
+Unmatched lines|Lignes non rapprochées|Liy ki pa matche|Líneas sin conciliar
+Changed or missing source records|Écritures modifiées ou manquantes|Dosye sous ki chanje oswa manke|Registros modificados o faltantes
+Statement arithmetic difference|Écart de calcul du relevé|Diferans nan kalkil relve a|Diferencia aritmética del extracto
+Match to book transaction|Associer à une écriture|Asosye ak tranzaksyon an|Vincular con transacción registrada
+Unmatched|Non rapproché|Pa matche|Sin conciliar
+Reconciled|Rapproché|Rekonsilye|Conciliado
+Reopen with reason|Rouvrir avec un motif|Relouvri avèk rezon|Reabrir con motivo
+Finish reconciliation|Terminer le rapprochement|Fini rekonsilyasyon an|Finalizar conciliación
+Download reconciliation report|Télécharger le rapport de rapprochement|Telechaje rapò rekonsilyasyon|Descargar informe de conciliación
+Reconciliation history|Historique du rapprochement|Istwa rekonsilyasyon|Historial de conciliación
+Start with your bank statement|Commencez par votre relevé bancaire|Kòmanse ak relve labank ou|Empiece con su extracto bancario
+Review CSV before import|Vérifier le CSV avant importation|Revize CSV anvan ou enpòte|Revise el CSV antes de importar
+Importing does not post accounting transactions.|L’importation ne crée aucune écriture comptable.|Enpòtasyon pa kreye tranzaksyon kontab.|La importación no registra asientos contables.
+Record missing bank fees or receipts in Expenses or Payments first, then refresh. Do not create them twice.|Enregistrez d’abord les frais ou encaissements manquants dans Dépenses ou Paiements, puis actualisez. Ne les créez pas deux fois.|Anrejistre frè oswa lajan resevwa ki manke nan Depans oswa Peman, epi rafrechi. Pa kreye yo de fwa.|Registre primero las comisiones o cobros faltantes en Gastos o Pagos y actualice. No los duplique.
+Add an account, import a CSV with date, description, amount columns, then match each line. Use positive amounts for deposits and negative amounts for withdrawals.|Ajoutez un compte, importez un CSV avec les colonnes date, description, amount, puis associez chaque ligne. Dépôts positifs, retraits négatifs.|Ajoute yon kont, enpòte CSV ak kolòn date, description, amount, epi asosye chak liy. Depo pozitif, retrè negatif.|Añada una cuenta, importe un CSV con columnas date, description, amount y concilie cada línea. Depósitos positivos y retiros negativos.
+Statement import only; no bank connection or transfer. Matching never creates another receipt or expense. This first reconciliation covers workspace receipts and paid expenses; branch and vendor ledgers are separate.|Importation de relevés uniquement, sans connexion bancaire ni virement. Le rapprochement ne crée aucun doublon. Il couvre les encaissements et dépenses payées de cet espace ; les registres des succursales et fournisseurs sont séparés.|Se enpòtasyon relve sèlman, san koneksyon oswa transfè labank. Rekonsilyasyon pa kreye doub tranzaksyon. Li kouvri lajan resevwa ak depans peye espas sa a; rejis sikisal ak founisè rete apa.|Solo importación de extractos, sin conexión bancaria ni transferencias. Conciliar no duplica registros. Cubre cobros y gastos pagados de este espacio; los registros de sucursales y proveedores son independientes.
+Service & recovery|Services et récupération|Sèvis ak rekiperasyon|Servicios y recuperación
+Check readiness, save a business snapshot, and verify its integrity.|Vérifiez les connexions, sauvegardez les données et contrôlez leur intégrité.|Verifye koneksyon yo, sove yon kopi done biznis la epi tcheke entegrite li.|Compruebe las conexiones, guarde una copia y verifique su integridad.
+Service readiness|État des services|Eta sèvis yo|Estado de servicios
+Check service readiness|Vérifier les services|Verifye sèvis yo|Comprobar servicios
+No payment is created by these checks.|Ces contrôles ne créent aucun paiement.|Verifikasyon sa yo pa kreye peman.|Estas comprobaciones no crean pagos.
+Configured|Configuré|Konfigire|Configurado
+Needs setup|Configuration nécessaire|Bezwen konfigirasyon|Requiere configuración
+Business recovery snapshots|Copies de récupération de l’entreprise|Kopi rekiperasyon biznis|Copias de recuperación del negocio
+Create and verify snapshot|Créer et vérifier une copie|Kreye epi verifye yon kopi|Crear y verificar copia
+Refresh snapshots|Actualiser les copies|Rafrechi kopi yo|Actualizar copias
+Verify downloaded backup|Vérifier une sauvegarde téléchargée|Verifye sovgad telechaje|Verificar copia descargada
+Includes workspace, branches, vendors, HR and reconciliation records. Excludes authentication, provider secrets, queued messages and uploaded media. Keep a downloaded copy outside the platform.|Inclut l’espace de travail, les succursales, fournisseurs, RH et rapprochements. Exclut l’authentification, les secrets, messages en attente et fichiers joints. Conservez une copie téléchargée hors plateforme.|Gen done espas travay, sikisal, founisè, RH ak rekonsilyasyon. Pa gen otantifikasyon, sekrè sèvis, mesaj annatant ak fichye telechaje. Kenbe yon kopi deyò platfòm nan.|Incluye espacio de trabajo, sucursales, proveedores, RR. HH. y conciliación. Excluye autenticación, secretos, mensajes pendientes y archivos subidos. Guarde una copia fuera de la plataforma.
+The verification drill restores a copy in isolation. It does not overwrite live records or prove disaster recovery of the hosting service.|Le contrôle recharge une copie isolée. Il ne remplace pas les données actives et ne prouve pas la reprise après sinistre de l’hébergeur.|Verifikasyon an relouvri yon kopi apa. Li pa ranplase done aktif yo ni pwouve rekiperasyon apre dezas sèvis ebèjman an.|La comprobación carga una copia aislada. No sobrescribe registros activos ni demuestra la recuperación ante desastres del alojamiento.
+Sign in to verify your own cloud services and backups.|Connectez-vous pour vérifier vos services et sauvegardes.|Konekte pou verifye pwòp sèvis ak sovgad ou yo.|Inicie sesión para verificar sus servicios y copias.
+Customer journey|Parcours client|Pakou kliyan|Recorrido del cliente
+Guided customer journey|Parcours client guidé|Pakou kliyan gide|Recorrido guiado del cliente
+Enter information once. Follow one customer from first contact to follow-up.|Saisissez les informations une seule fois. Accompagnez le client du premier contact au suivi.|Antre enfòmasyon yo yon sèl fwa. Swiv kliyan an depi premye kontak rive nan suivi.|Introduzca los datos una vez. Acompañe al cliente desde el primer contacto hasta el seguimiento.
+Stages use linked records. Acceptance and signatures are verified separately; payment records are not bank verification.|Les étapes utilisent les dossiers liés. Acceptation et signatures sont vérifiées séparément ; un paiement enregistré ne constitue pas une vérification bancaire.|Etap yo itilize dosye ki lye. Akseptasyon ak siyati verifye apa; yon peman anrejistre pa verifikasyon labank.|Las etapas usan registros vinculados. La aceptación y las firmas se verifican por separado; registrar un pago no es una verificación bancaria.
+Acceptance|Acceptation|Akseptasyon|Aceptación
+Follow-up|Suivi|Suivi|Seguimiento
+Next action|Prochaine action|Pwochen aksyon|Siguiente acción
+Needs review|À vérifier|Bezwen revizyon|Requiere revisión
+Review customer profile|Vérifier le profil client|Revize pwofil kliyan|Revisar perfil del cliente
+Prepare quote|Préparer un devis|Prepare yon devi|Preparar presupuesto
+Review customer acceptance|Vérifier l’acceptation du client|Verifye akseptasyon kliyan|Revisar aceptación del cliente
+Prepare onboarding|Préparer l’accueil client|Prepare akèy kliyan|Preparar incorporación
+Prepare invoice from quote|Préparer une facture depuis le devis|Prepare fakti apati devi|Preparar factura desde presupuesto
+Review outstanding invoice|Vérifier la facture impayée|Revize fakti ki poko peye|Revisar factura pendiente
+Plan customer follow-up|Planifier le suivi client|Planifye suivi kliyan|Planificar seguimiento
+Compose follow-up|Rédiger un suivi|Ekri mesaj suivi|Redactar seguimiento
+Linked source records|Dossiers sources liés|Dosye sous ki lye|Registros de origen vinculados
+Review the quote, then choose Convert to invoice.|Vérifiez le devis, puis choisissez Convertir en facture.|Revize devi a, epi chwazi Konvèti an fakti.|Revise el presupuesto y elija Convertir en factura.
+Check customer satisfaction|Vérifier la satisfaction client|Verifye satisfaksyon kliyan|Comprobar satisfacción del cliente
+Discuss next service|Discuter du prochain service|Diskite sou pwochen sèvis|Hablar del siguiente servicio
+Payment is recorded|Un paiement est enregistré|Yon peman anrejistre|Se registra un pago
+Customer follow-up is due|Un suivi client arrive à échéance|Li lè pou suivi kliyan|Vence un seguimiento
+Requested documents are received|Les documents demandés sont reçus|Dokiman yo mande yo resevwa|Se reciben los documentos solicitados
+Customer condition|Filtre client|Filtè kliyan|Condición de cliente
+Minimum amount (0 = any)|Montant minimum (0 = tous)|Montan minimòm (0 = nenpòt)|Importe mínimo (0 = cualquiera)
+Wait before review|Délai avant vérification|Tan anvan revizyon|Espera antes de revisar
+Immediately|Immédiatement|Touswit|Inmediatamente
+1 hour|1 heure|1 èdtan|1 hora
+1 day|1 jour|1 jou|1 día
+3 days|3 jours|3 jou|3 días
+7 days|7 jours|7 jou|7 días
+30 days|30 jours|30 jou|30 días
+Review payment and prepare confirmation|Vérifier le paiement et préparer la confirmation|Verifye peman epi prepare konfimasyon|Revisar pago y preparar confirmación
+Review due customer follow-up|Vérifier le suivi client à effectuer|Revize suivi kliyan ki rive|Revisar seguimiento pendiente
+Review received documents and continue onboarding|Vérifier les documents reçus et poursuivre l’accueil|Revize dokiman resevwa epi kontinye akèy|Revisar documentos recibidos y continuar incorporación
+Request documents|Demander des documents|Mande dokiman|Solicitar documentos
+Document requests|Demandes de documents|Demann dokiman|Solicitudes de documentos
+Confirm received|Confirmer la réception|Konfime resepsyon|Confirmar recepción
+Requested|Demandé|Yo mande|Solicitado
+Customer notified|Client ayant signalé l’envoi|Kliyan fè konnen li voye|Cliente notificó el envío
+File upload is not connected. Arrange a secure delivery channel; a customer notification is not proof of receipt.|Le dépôt de fichiers n’est pas connecté. Convenez d’un canal sécurisé ; la notification du client n’est pas une preuve de réception.|Telechajman fichye pa konekte. Dakò sou yon kanal sekirize; notifikasyon kliyan pa prèv resepsyon.|La carga de archivos no está conectada. Acuerde un canal seguro; una notificación del cliente no demuestra la recepción.
+I provided this document through the agreed secure channel.|J’ai transmis ce document par le canal sécurisé convenu.|Mwen voye dokiman sa a nan kanal sekirize nou te dakò a.|Envié este documento por el canal seguro acordado.
+Notify business|Informer l’entreprise|Avèti biznis la|Notificar al negocio
+Confirm your document notification.|Confirmez votre notification d’envoi.|Konfime notifikasyon dokiman ou.|Confirme la notificación del documento.
+Custom document name (optional)|Nom de document personnalisé (facultatif)|Non dokiman pèsonalize (opsyonèl)|Nombre de documento personalizado (opcional)
+Save request|Enregistrer la demande|Sove demann|Guardar solicitud
+Source changed — reopen and review|Source modifiée — rouvrir et vérifier|Sous chanje — relouvri epi revize|Origen modificado — reabrir y revisar

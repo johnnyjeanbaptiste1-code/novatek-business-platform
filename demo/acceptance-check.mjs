@@ -1,0 +1,30 @@
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+const store=new Map();
+const c=vm.createContext({console,structuredClone,crypto,URL,Intl,Date,setTimeout:()=>0,clearTimeout(){},setInterval:()=>0,location:{href:'https://preview.example/'},localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},navigator:{onLine:true},window:{nvUiDictionary:{},addEventListener(){}},document:{addEventListener(){},querySelector(){return {addEventListener(){}}}},matchMedia:()=>({matches:false,addEventListener(){}})});
+let app=readFileSync('dist/app.js','utf8');app=app.slice(0,app.indexOf('ensureIndustryCatalog();const requestedView'));vm.runInContext(app,c);
+const run=s=>vm.runInContext(s,c);
+run(`state.invoices=[];state.payments=[];state.expenses=[];state.products=[];`);
+const baseline=run(`reportData('Profit & loss')[0][1]`);
+run(`state.invoices=[{id:'QA-INVOICE',contact:'qa',status:'Sent',date:'2026-09-01',due:'2026-09-10',lines:[{qty:2,price:125}],discount:25,tax:10}];`);
+const output=[];
+function check(name,actual,expected){output.push({name,status:actual===expected?'PASS':'FAIL',actual,expected})}
+check('Document total: discount before tax',run(`total(state.invoices[0])`),247.5);
+check('Sales revenue excludes tax and applies discount',run(`reportData('Profit & loss')[0][1]`)-baseline,225);
+run(`state.invoices[0].status='Void'`);
+check('Voided invoice does not add revenue',run(`reportData('Profit & loss')[0][1]`)-baseline,0);
+run(`state.invoices=[];state.products=[{id:'active',name:'Active',type:'Product',stock:2,cost:10},{id:'removed',name:'Removed',type:'Product',stock:2,cost:30,deletedAt:'2026-09-24'}]`);
+check('Inventory statement total equals displayed active inventory rows',run(`reportData('Inventory valuation').at(-1)[1]`),20);
+run(`state.invoices=[{id:'partial',status:'Sent',date:'2026-08-01',due:'2026-08-25',lines:[{qty:1,price:100}]},{id:'void',status:'Void',date:'2026-08-01',due:'2026-08-25',lines:[{qty:1,price:100}]},{id:'undated',status:'Sent',date:'2026-08-01',due:'',lines:[{qty:1,price:50}]}];state.payments=[{invoice:'partial',amount:25,date:'2026-09-01'},{invoice:'partial',amount:10,status:'failed',date:'2026-09-01'}]`);
+check('Receivables subtract valid partial payments and exclude void invoices',run(`outstanding('2026-09-24')`),125);
+check('Aging places exactly 30 days past due in 1–30',run(`reportData('AR aging','2026-09-24')[1][1]`),75);
+check('Aging moves balance to 31–60 on the next day',run(`reportData('AR aging','2026-09-25')[2][1]`),75);
+check('Missing due dates are separately reported',run(`reportData('AR aging','2026-09-24')[4][1]`),50);
+check('Aging total agrees with remaining receivables',run(`reportData('AR aging','2026-09-24').at(-1)[1]`),125);
+run(`state.expenses=[{amount:80,status:'Unpaid',date:'2026-08-01',due:'2026-08-25'},{amount:30,status:'Unpaid',date:'2026-08-01'},{amount:99,status:'Unpaid',deletedAt:'2026-09-01',due:'2026-08-25'}];state.deals=[]`);
+check('Payable aging uses actual due dates',run(`reportData('AP aging','2026-09-24')[1][1]`),80);
+check('Payable total excludes deleted expenses',run(`reportData('AP aging','2026-09-24').at(-1)[1]`),110);
+check('Empty pipeline has zero average deal value',run(`reportData('KPI & sales').at(-1)[1]`),0);
+console.log(JSON.stringify({scope:'Isolated in-memory financial acceptance checks; no external services or customer records',checks:output},null,2));
+
+if(output.some(check=>check.status!=='PASS'))process.exitCode=1;

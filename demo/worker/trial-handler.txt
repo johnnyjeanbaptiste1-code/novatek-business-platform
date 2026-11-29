@@ -1,0 +1,40 @@
+// Owner-only billing test. This is not a public signup or paid entitlement service.
+async function billingTest(request,env){
+ const url=new URL(request.url);
+ if(!await authorized(request))return json({error:'Sign in as the preview owner.'},401);
+ if(!env.DB)return json({error:'Trial service unavailable.'},503);
+ const allowed=(url.pathname==='/api/billing'&&request.method==='GET')||(['/api/billing/trial','/api/billing/consume'].includes(url.pathname)&&request.method==='POST');
+ if(!allowed)return json({error:'Unsupported billing operation.'},405);
+ let body={};
+ if(request.method==='POST'){
+  if(request.headers.get('Origin')!==url.origin)return json({error:'Invalid request origin.'},403);
+  if(!request.headers.get('Content-Type')?.includes('application/json'))return json({error:'Expected JSON.'},415);
+  const raw=await request.text();if(raw.length>2048)return json({error:'Request too large.'},413);
+  try{body=JSON.parse(raw)}catch{return json({error:'Invalid JSON.'},400)}
+  if(!body||typeof body!=='object'||Array.isArray(body))return json({error:'Invalid request.'},400);
+ }
+ try{
+  const now=Date.now();
+  await env.DB.prepare('CREATE TABLE IF NOT EXISTS novatek_trial_test (id TEXT PRIMARY KEY, started INTEGER NOT NULL, ends INTEGER NOT NULL, version TEXT NOT NULL, used INTEGER NOT NULL DEFAULT 0, requests TEXT NOT NULL DEFAULT \'[]\')').run();
+  const read=()=>env.DB.prepare("SELECT started,ends,version,used,requests FROM novatek_trial_test WHERE id='owner'").first();
+  if(url.pathname.endsWith('/trial')){
+   if(body.version!=='2026-09-23'||Object.keys(body).length!==1)return json({error:'Invalid trial version.'},400);
+   await env.DB.prepare("INSERT OR IGNORE INTO novatek_trial_test (id,started,ends,version) VALUES ('owner',?,?,?)").bind(now,now+7*86400000,body.version).run();
+  }
+  if(url.pathname.endsWith('/consume')){
+   if(body.action!=='demo'||typeof body.requestId!=='string'||!/^[a-f0-9-]{36}$/.test(body.requestId)||Object.keys(body).length!==2)return json({error:'Invalid action request.'},400);
+   let accepted=false;
+   for(let attempt=0;attempt<4;attempt++){
+    const row=await read();if(!row||row.ends<=now)return json({error:'Trial is not active.'},403);
+    const requests=JSON.parse(row.requests);
+    if(requests.includes(body.requestId)){accepted=true;break}
+    if(row.used>=50)return json({error:'Trial allowance reached.'},429);
+    requests.push(body.requestId);
+    const changed=await env.DB.prepare("UPDATE novatek_trial_test SET used=used+1,requests=? WHERE id='owner' AND used=? AND ends>? AND used<50").bind(JSON.stringify(requests),row.used,now).run();
+    if(changed.meta.changes===1){accepted=true;break}
+   }
+   if(!accepted)return json({error:'Another request is in progress. Retry with the same request ID.'},409);
+  }
+  const row=await read();return json({mode:'owner-only-test',serverTime:new Date(now).toISOString(),trial:row?{startsAt:new Date(row.started).toISOString(),endsAt:new Date(row.ends).toISOString(),status:row.ends>now?'active':'expired',used:row.used,remaining:Math.max(0,50-row.used)}:null});
+ }catch{return json({error:'Trial service unavailable; no paid action was performed.'},503)}
+}

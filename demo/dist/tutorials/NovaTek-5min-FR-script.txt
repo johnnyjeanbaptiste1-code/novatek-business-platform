@@ -1,0 +1,44 @@
+00:00  Ouvrez votre espace
+Bienvenue dans Nova Tek. En cinq minutes, nous allons ajouter un client, préparer une facture et consulter les rapports clients. Ce parcours utilise des données fictives. Suivez le pointeur dans l'espace de travail complet. Commencez par Clients dans le menu à gauche. Vous pouvez faire une pause pour pratiquer.
+
+00:20  Clients → Nouveau contact
+La liste des clients regroupe vos relations professionnelles. Avant de créer une fiche, recherchez le nom ou l'adresse électronique pour éviter les doublons. Pour un nouveau client, cliquez sur Nouveau contact. Cette même fiche pourra ensuite relier devis, rendez vous, factures, paiements et messages.
+
+00:40  Saisissez les coordonnées
+Saisissez le nom complet, l'adresse électronique et le téléphone du client. Notre exemple s'appelle Alex Martin. Un astérisque indique les champs obligatoires. Vous pouvez également examiner les informations extraites d'un document ou d'une photo. Vérifiez chaque donnée avant de l'enregistrer. Une suggestion automatique n'est pas une information confirmée.
+
+01:00  Vérifiez → Enregistrez
+Parcourez le formulaire et vérifiez les informations. Les champs facultatifs peuvent rester vides lorsqu'ils ne sont pas utiles. Choisissez le statut du client et la personne responsable du suivi. Cliquez sur Enregistrer lorsque les données sont correctes. Cette action crée une fiche, mais n'envoie aucun message au client.
+
+01:20  Recherchez → Consultez
+Saisissez Alex Martin dans la recherche des clients. La liste affiche les fiches correspondantes pour vous aider à trouver la bonne personne. Vérifiez l'adresse électronique avant d'ouvrir le profil. Cliquez sur Voir pour accéder à son espace, au lieu de créer une deuxième fiche portant le même nom.
+
+01:40  Un profil client connecté
+Le profil rassemble les informations et les travaux du client. Consultez le solde, les tâches ouvertes et les dernières interactions. Les onglets organisent les travaux, documents, messages et paiements. Sélectionnez Documents. Les liens vous permettent de retrouver les pièces sources pour comprendre un montant ou une interaction précédente.
+
+02:00  Préparez une facture
+Dans l'onglet Documents, choisissez Nouvelle facture. En partant du profil, le document reste associé au client sélectionné. Vous pouvez préparer un devis avant la facture lorsqu'une acceptation est nécessaire. Vérifiez le document que vous créez afin de ne pas facturer deux fois la même prestation.
+
+02:20  Vérifiez le client sélectionné
+En haut de la facture, vérifiez qu'Alex est sélectionné. Contrôlez les coordonnées, la date d'émission et l'échéance. Si nécessaire, choisissez un autre contact existant et vérifiez à nouveau les champs. Descendez ensuite vers les produits et services. Ne supposez pas que tous les champs facultatifs sont remplis automatiquement.
+
+02:40  Choisissez les articles
+Choisissez un article dans la liste des produits et services. L'exemple utilise un article fictif à quatre vingt quinze dollars. Passez la quantité de un à deux. Le catalogue évite de ressaisir les mêmes informations, mais vérifiez toujours la description et le prix unitaire avant de continuer.
+
+03:00  Vérifiez le total
+Le total de l'exemple atteint maintenant cent quatre vingt dix dollars, avant d'autres ajustements. Vérifiez les quantités, prix, remises et taxes. Une facture préparée ne prouve pas qu'un paiement a été reçu. Dans cette démonstration, cliquez sur Annuler pour quitter le formulaire sans créer de facture ni envoyer de message.
+
+03:20  Comptabilité et finances
+Ouvrez Comptabilité et finances dans le menu. Cet espace regroupe les ventes, encaissements, dépenses, comptes et rapports. Commencez par votre question : quels montants sont entrés, quels clients doivent encore payer, ou quelles échéances approchent ? Choisissez Rapports et prévisions pour poursuivre notre visite guidée.
+
+03:40  Rapports → Relevé client
+Le menu propose le relevé client et les ventes par client. Le relevé présente l'activité et le solde d'une personne. Les ventes par client permettent des comparaisons. Ouvrez d'abord le relevé. Gardez la période choisie à l'esprit : des dates différentes peuvent produire des totaux différents sans modification des transactions.
+
+04:00  Choisissez le client et les dates
+Sélectionnez le client et la période du relevé. Nous utilisons ici Amélie Joseph, une cliente fictive existante. Choisissez le type de relevé adapté à votre question, puis lancez le rapport. Vérifiez le nom et les dates avant de partager. Ces filtres déterminent quelles opérations enregistrées sont présentées.
+
+04:20  Examinez le relevé
+Examinez les factures, les paiements et le solde restant. La section d'ancienneté permet de repérer les retards. Utilisez les liens disponibles pour consulter les opérations sources. Vous pouvez imprimer, enregistrer un PDF ou exporter lorsque ces options sont proposées. Rapprochez les opérations avant de les considérer comme des mouvements bancaires confirmés.
+
+04:40  Ventes par client
+Revenez aux rapports et ouvrez Ventes par client. Comparez le graphique avec le tableau détaillé en conservant des dates cohérentes. Pratiquez ces étapes dans la démonstration fictive. Vous avez suivi un client depuis sa fiche jusqu'à la facturation et aux rapports. Votre entreprise. Votre langue. En ligne ou hors connexion.

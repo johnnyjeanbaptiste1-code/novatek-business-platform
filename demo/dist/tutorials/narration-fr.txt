@@ -1,0 +1,39 @@
+1. Bienvenue dans NovaTek
+Commencez avec la démo fictive gratuite. Aucun message réel ni paiement réel n’est créé.
+Utilisez Aujourd’hui pour les priorités, Clients pour les relations et Finances pour les comptes.
+Ce parcours illustré présente les étapes. Les écrans varient selon votre secteur et votre rôle.
+
+2. Configurez votre entreprise
+Renseignez le nom, l’adresse, le téléphone et l’adresse e-mail de votre entreprise.
+Choisissez votre secteur et votre catégorie. Examinez les menus et le catalogue proposés.
+Enregistrez. Vérifiez la devise et le fuseau horaire avant de préparer des documents financiers.
+
+3. Ajoutez le client une seule fois
+Recherchez d’abord le client pour éviter les doublons. Choisissez ensuite Nouveau contact.
+Saisissez le nom, l’adresse e-mail et le téléphone. Vérifiez toute information extraite d’un document.
+Enregistrez Alex. Sélectionnez ce contact dans les formulaires suivants pour préremplir ses coordonnées.
+
+4. Repérez les priorités
+Consultez les tâches urgentes et les factures en retard. Développez la liste si nécessaire.
+Ouvrez la fiche du client pour voir ses travaux, documents, messages et paiements liés.
+Choisissez la prochaine action. Personnalisez les raccourcis selon votre rôle et votre secteur.
+
+5. Préparez le devis et la facture
+Sélectionnez Alex et deux services à 125 dollars chacun. Vérifiez la remise de 25 dollars et la taxe.
+Enregistrez le devis. Après acceptation, convertissez-le une seule fois en facture, puis vérifiez-la.
+Vérifiez l’échéance, le destinataire et le lien de paiement avant l’envoi. Un devis n’est pas un paiement.
+
+6. Enregistrez et vérifiez les montants
+Enregistrez un paiement de 100 dollars sur la facture de 225 dollars. Le solde est de 125 dollars.
+Vérifiez le destinataire et préparez une confirmation si nécessaire. Évitez les écritures en double.
+Ouvrez Comptabilité ou Rapports dans Finances. Un paiement enregistré ne constitue pas une vérification bancaire.
+
+7. Communiquez dans sa langue
+Choisissez le client, un modèle et le canal : e-mail, SMS ou WhatsApp.
+Sélectionnez la langue du destinataire, indépendamment de celle de l’interface. Vérifiez la signature.
+L’envoi nécessite une connexion disponible. Un brouillon n’est pas un message livré : vérifiez le statut.
+
+8. Continuez malgré les interruptions
+Connectez-vous sur votre appareil personnel. Vérifiez la disponibilité hors connexion avant de vous y fier.
+Pendant une coupure, les données prises en charge restent locales. Les envois et paiements nécessitent internet.
+Au retour du réseau, vérifiez la synchronisation et les conflits. Retrouvez la vidéo dans Plus → Guide utilisateur.

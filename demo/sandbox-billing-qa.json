@@ -1,0 +1,111 @@
+{
+  "run": "novatek-qa-20260924",
+  "results": [
+    {
+      "case": "initial",
+      "status": "active",
+      "invoice": "in_1UJITNPIBcPV4qmtfujaXJGM"
+    },
+    {
+      "case": "local-webhook-past_due",
+      "status": "past_due",
+      "active": false,
+      "plan": "starter",
+      "interval": "month",
+      "periodEnd": "2026-12-24T19:38:22.000Z",
+      "cancelAtPeriodEnd": false,
+      "seats": 1,
+      "canManage": true
+    },
+    {
+      "case": "recovery",
+      "invoice": "in_1UJIXoPIBcPV4qmtloWWDtTC",
+      "status": "paid",
+      "paid": 2900
+    },
+    {
+      "case": "local-webhook-active",
+      "status": "active",
+      "active": true,
+      "plan": "starter",
+      "interval": "month",
+      "periodEnd": "2026-12-24T19:38:22.000Z",
+      "cancelAtPeriodEnd": false,
+      "seats": 1,
+      "canManage": true
+    },
+    {
+      "case": "team-year-change",
+      "status": "active",
+      "price": "price_1UJBjBPIBcPV4qmtk32S16P7",
+      "invoice": "in_1UJIZWPIBcPV4qmt5w6tEC2q"
+    },
+    {
+      "case": "local-webhook-active",
+      "status": "active",
+      "active": true,
+      "plan": "team",
+      "interval": "year",
+      "periodEnd": "2027-09-24T19:38:22.000Z",
+      "cancelAtPeriodEnd": false,
+      "seats": 10,
+      "canManage": true
+    }
+  ],
+  "portal": {
+    "id": "bpc_1UJIKHPIBcPV4qmtIJtHGrYY",
+    "updates": {
+      "billing_cycle_anchor": "unchanged",
+      "default_allowed_updates": [
+        "price"
+      ],
+      "enabled": true,
+      "proration_behavior": "always_invoice",
+      "schedule_at_period_end": {
+        "conditions": []
+      },
+      "trial_update_behavior": "end_trial"
+    }
+  },
+  "clock": "clock_1UJITKPIBcPV4qmtcYwl9SVG",
+  "customer": "cus_VJwM8WzqdNinK5",
+  "sub": "sub_1UJITNPIBcPV4qmtXxC7Zy7b",
+  "firstEnd": 1792870702,
+  "latest": {
+    "clockStatus": "ready",
+    "time": 1795556302,
+    "subscription": "active",
+    "end": 1821814702,
+    "invoices": [
+      {
+        "id": "in_1UJIZWPIBcPV4qmt5w6tEC2q",
+        "status": "paid",
+        "paid": 146152,
+        "due": 146152,
+        "reason": "subscription_update"
+      },
+      {
+        "id": "in_1UJIXoPIBcPV4qmtloWWDtTC",
+        "status": "paid",
+        "paid": 2900,
+        "due": 2900,
+        "reason": "subscription_cycle"
+      },
+      {
+        "id": "in_1UJITjPIBcPV4qmtRvIw5EuV",
+        "status": "paid",
+        "paid": 2900,
+        "due": 2900,
+        "reason": "subscription_cycle"
+      },
+      {
+        "id": "in_1UJITNPIBcPV4qmtfujaXJGM",
+        "status": "paid",
+        "paid": 2900,
+        "due": 2900,
+        "reason": "subscription_create"
+      }
+    ]
+  },
+  "failureEnd": 1795549102
+}

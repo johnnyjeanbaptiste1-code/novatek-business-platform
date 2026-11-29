@@ -1,0 +1,28 @@
+function nvAdminRows(){return window.AdministrativeServiceModel.serviceRows(state.industryRecords||[],state.checklists||{},industryConfig['Immigration services'].docs,businessDateOffset(0))}
+function nvAdminBoard(){
+ const rows=nvAdminRows(),visible=rows.filter(x=>matches(x.record));
+ return head('Client services','Keep intake, paperwork and follow-ups moving.',btn('+ New engagement','new-engagement','primary'))+
+ `<div class="metrics">${metric('Active services',rows.filter(x=>!x.completed).length,'Administrative work','brief')}${metric('Follow-ups due',rows.filter(x=>x.followUpDue).length,'Today or earlier','calendar')}${metric('Missing checklist items',rows.filter(x=>!x.completed&&x.missing.length).length,'Services needing information','file')}${metric('Needs an owner',rows.filter(x=>!x.completed&&!x.record.owner).length,'Assign responsibility','users')}</div>`+
+ `<section class="panel"><h2>${t('Customer journey')}</h2><div class="actions">${['CRM','Client onboarding','Document checklist','Immigration forms','Customer portal','Invoices','Communications'].map(v=>`<button data-nav="${esc(v)}">${esc(t(v))}</button>`).join('')}</div><p>${t('Collect client-provided information, prepare paperwork, request client review, and track service delivery.')}</p></section>`+
+ toolbar('Search engagement or client…',industryConfig['Immigration services'].stages)+
+ `<section class="panel" style="overflow:auto;margin-top:16px">${table(['Service / client','Stage','Next action / owner','Dates',''],visible.map(x=>{const r=x.record;return `<tr><td><strong>${esc(r.name)}</strong><br>${esc(r.client)}</td><td>${badge(t(r.status),'blue')}<br><small>${x.missing.length} ${t('unchecked checklist items')}</small></td><td>${esc(t(x.nextAction))}<br><small>${esc(r.owner||t('Unassigned'))}</small></td><td>${t('Target')}: ${esc(r.due||'—')}${x.overdue?' · '+t('Overdue'):''}<br>${t('Follow-up')}: ${esc(r.followUp||'—')}${x.followUpDue?' · '+t('Due'):''}</td><td><button data-admin-service="${esc(r.id)}">${t('Open service')}</button>${btn('Manage','engagement','small',`data-id="${esc(r.id)}"`)}<button data-workflow-message="industryRecords" data-id="${esc(r.id)}">${t('Message / follow up')}</button></td></tr>`})).replace('<tbody></tbody>','<tbody><tr><td colspan="5">'+t('No services match. Create an engagement to get started.')+'</td></tr></tbody>')}</section>`;
+}
+function nvAdminOpen(id){
+ const row=nvAdminRows().find(x=>x.record.id===id);if(!row)return;const r=row.record;
+ const linked=state.contacts.find(c=>!c.deletedAt&&c.id===(r.clientContact||r.contact));
+ const tasks=(state.tasks||[]).filter(x=>!x.deletedAt&&x.engagement===id);
+ modal('Service overview',`<h3>${esc(r.name)}</h3><p>${esc(r.client)} · ${badge(t(r.status),'blue')}</p><div class="actions">${linked?`<button type="button" data-next-client="${esc(linked.id)}">${t('Client workspace')}</button>`:''}<button type="button" data-admin-plan="${esc(id)}">${t('Plan follow-up')}</button><button type="button" data-workflow-message="industryRecords" data-id="${esc(id)}">${t('Review message')}</button></div><h3>${t('Administrative summary')}</h3><pre style="white-space:pre-wrap;font:inherit">${esc(window.AdministrativeServiceModel.administrativeSummary(row))}</pre><h3>${t('Linked follow-up tasks')}</h3>${tasks.map(x=>`<p>${esc(x.name)} · ${esc(x.due||'—')} · ${t(x.done?'Done':'Open')} <button type="button" data-flow-task="workspace:${esc(x.id)}">${t('Review source')}</button></p>`).join('')||'<p>'+t('No follow-up task saved yet.')+'</p>'}<h3>${t('Service history')}</h3>${(r.serviceHistory||[]).slice(-10).reverse().map(x=>`<p>${esc(x.date)} · ${esc(x.text)}</p>`).join('')||'<p>'+t('No service updates recorded yet.')+'</p>'}`);
+}
+function nvAdminPlan(id){
+ const row=nvAdminRows().find(x=>x.record.id===id);if(!row)return;const r=row.record;
+ const owners=[...new Set([...(state.team||[]).map(x=>x.name),r.owner].filter(Boolean))];
+ modal('Plan follow-up',field('Next administrative action','nextAction',r.nextAction||row.nextAction,'text','required maxlength="240"')+selectField('Responsible person','owner',[['','Unassigned'],...owners.map(x=>[x,x])],r.owner||'')+field('Follow-up date','followUp',r.followUp||businessDateOffset(1),'date','required')+`<label><input type="checkbox" name="task" checked> ${t('Create or update the linked follow-up task')}</label>`,f=>{
+  const current=nvAdminRows().find(x=>x.record.id===id)?.record;if(!current){toast(t('Service no longer available.'));return}
+  const nextAction=String(f.get('nextAction')||'').trim();if(!nextAction){toast(t('Enter a next action.'));return}
+  Object.assign(current,{nextAction,owner:String(f.get('owner')||''),followUp:String(f.get('followUp')||'')});
+  current.serviceHistory=[...(current.serviceHistory||[]),{date:new Date().toISOString(),text:'Follow-up planned: '+nextAction+' · '+current.followUp}].slice(-100);
+  if(f.has('task')&&!row.completed){state.tasks??=[];let task=state.tasks.find(x=>!x.deletedAt&&!x.done&&x.engagement===id);if(!task){task={id:uid(),engagement:id,done:false};state.tasks.push(task)}Object.assign(task,{name:nextAction,detail:current.name+' · '+current.client,owner:current.owner,due:current.followUp,contact:current.clientContact||current.contact||''})}
+  save();close();renderPage();toast(t('Follow-up saved. No message was sent.'));
+ },'Save follow-up');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!['Immigration services','Multi-Services Company'].includes(state.industry))return;if(b.dataset.adminService)nvAdminOpen(b.dataset.adminService);if(b.dataset.adminPlan)nvAdminPlan(b.dataset.adminPlan)});

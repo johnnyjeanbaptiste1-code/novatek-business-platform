@@ -1,0 +1,11 @@
+import {stock} from './branch-model.js';
+const threshold=p=>Number.isFinite(Number(p.reorderPoint))&&Number(p.reorderPoint)>=0?Number(p.reorderPoint):10;
+export function stockAlerts(workspace={},branches=null,{includeMain=true}={}){
+ const alerts=[],migrated=new Set((branches?.legacyStock||[]).map(r=>r.sourceId));
+ const add=(p,available,onHand,reserved,scope,policy={})=>{const min=threshold({...p,...policy}),supply=(policy.inventoryKind||p.inventoryKind)==='Supply';if(!Number.isFinite(available)||available>min)return;const status=available<=0?'Out of stock':supply?'Low supplies':'Low stock';alerts.push({key:(scope.id||'main')+':'+p.id,productId:p.id,name:p.name,sku:p.sku||'',available,onHand,reserved,threshold:min,kind:supply?'Supply':'Product',status,branchId:scope.id||'',branch:scope.name||'Main business',companyId:scope.companyId||'main'})};
+ if(includeMain)for(const p of workspace.products||[])if(p.type==='Product'&&!p.deletedAt&&!p.launchExcluded&&!migrated.has(p.id))add(p,Number(p.stock),Number(p.stock),0,{});
+ for(const b of branches?.branches||[]){if(b.archived)continue;for(const p of branches.products||[]){if(p.type!=='Product'||p.archived||p.companyId!==b.companyId||p.branchId&&p.branchId!==b.id||(branches.offerings||[]).some(o=>o.branchId===b.id&&o.productId===p.id&&o.enabled===false))continue;const s=stock(branches,b.id,p.id),policy=(branches.stockPolicies||[]).find(x=>x.branchId===b.id&&x.productId===p.id)||{};add(p,s.available,s.qty,s.reserved,b,policy)}}
+ return alerts.sort((a,b)=>(a.available<=0?0:1)-(b.available<=0?0:1)||a.available-b.available||a.key.localeCompare(b.key));
+}
+
+export function availability(branches){if(!branches)return [];if(Array.isArray(branches.stockView))return branches.stockView;return (branches.branches||[]).filter(b=>!b.archived).flatMap(b=>(branches.products||[]).filter(p=>p.type==='Product'&&!p.archived&&p.companyId===b.companyId&&(!p.branchId||p.branchId===b.id)&&!branches.offerings?.some(o=>o.branchId===b.id&&o.productId===p.id&&o.enabled===false)).map(p=>{const s=stock(branches,b.id,p.id);return{branchId:b.id,branch:b.name,companyId:b.companyId,productId:p.id,name:p.name,sku:p.sku||'',unit:p.unit||'unit',qty:s.qty,reserved:s.reserved,available:s.available}}))}

@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:10,000
+Welcome to Nova Tek. In five minutes, we will add a customer, prepare an invoice, and review customer reports. This walkthrough uses fictional records.
+
+2
+00:00:10,000 --> 00:00:20,000
+Follow the highlighted pointer through the full workspace. Start with Clients in the left menu. You can pause whenever you want to practice.
+
+3
+00:00:20,000 --> 00:00:30,000
+The client list brings your business relationships together. Before adding someone, search for an existing name or email to avoid duplicates.
+
+4
+00:00:30,000 --> 00:00:40,000
+For a new customer, click New contact. The same customer record can later connect to quotes, appointments, invoices, payments, and messages.
+
+5
+00:00:40,000 --> 00:00:50,000
+Enter the customer's full name, email, and telephone number. Our example is Alex Martin. Required fields are marked with an asterisk. You may also
+
+6
+00:00:50,000 --> 00:01:00,000
+review information captured from a document or photograph. Check every extracted detail yourself before saving; an automatic suggestion is not a verified fact.
+
+7
+00:01:00,000 --> 00:01:10,000
+Scroll through the form and review the information. Optional fields can remain empty when they are not relevant. Choose the correct customer status
+
+8
+00:01:10,000 --> 00:01:20,000
+and person responsible for follow up. Click Save when the details are correct. Saving creates a contact; it does not send a message.
+
+9
+00:01:20,000 --> 00:01:30,000
+Type Alex Martin into the customer search field. The list narrows to matching records, making it easier to find the right person. Check the
+
+10
+00:01:30,000 --> 00:01:40,000
+email address before opening the profile. Click View to see this customer's connected workspace, rather than creating another contact with the same name.
+
+11
+00:01:40,000 --> 00:01:50,000
+The customer profile brings related work into one place. Review the balance, open tasks, and recent activity. Tabs organize work, documents, messages, and payments.
+
+12
+00:01:50,000 --> 00:02:00,000
+Select Documents to continue. These links help you return to source records when you need to understand a total or a previous interaction.
+
+13
+00:02:00,000 --> 00:02:10,000
+In the Documents tab, choose New invoice. Beginning inside a customer profile keeps the document associated with the selected person. You can also prepare
+
+14
+00:02:10,000 --> 00:02:20,000
+a quote first when approval is needed. Review the record you are creating, so you do not accidentally issue the same invoice twice.
+
+15
+00:02:20,000 --> 00:02:30,000
+At the top of the invoice, confirm Alex is selected. Check the contact details, issue date, and due date. Choose another existing contact if necessary,
+
+16
+00:02:30,000 --> 00:02:40,000
+then review the resulting fields again. Scroll down to the product and service section. Do not assume every optional field has been completed automatically.
+
+17
+00:02:40,000 --> 00:02:50,000
+Choose an item from the product and service picker. The example shown uses a ninety five dollar demonstration item. Change the quantity from one to
+
+18
+00:02:50,000 --> 00:03:00,000
+two. Catalog entries save repeated typing, but always check the description and unit price. New templates may require you to enter your own price.
+
+19
+00:03:00,000 --> 00:03:10,000
+The example total is now one hundred ninety dollars before any additional adjustments. Review quantities, prices, discounts, and taxes before saving. A prepared invoice is
+
+20
+00:03:10,000 --> 00:03:20,000
+not proof of payment. In this tutorial, choose Cancel so we can demonstrate the form without creating a bill or sending anything to a customer.
+
+21
+00:03:20,000 --> 00:03:30,000
+Open Accounting and Finance from the workspace menu. This area groups sales and collections, expenses, accounting, and reports. Start with the question you
+
+22
+00:03:30,000 --> 00:03:40,000
+need to answer: what came in, who still owes you, or what is due next. Choose Reports and forecasts to continue our walkthrough.
+
+23
+00:03:40,000 --> 00:03:50,000
+The reports menu includes Client statement and Sales by customer. A client statement explains one customer's activity and remaining balance. Sales by customer compares business
+
+24
+00:03:50,000 --> 00:04:00,000
+across customers. Open Client statement first. Keep the reporting period in mind, because different dates can produce different totals without any underlying transaction changing.
+
+25
+00:04:00,000 --> 00:04:10,000
+Select the customer and the date range for the statement. Here we use Amélie Joseph, an existing fictional customer. Choose the statement type that
+
+26
+00:04:10,000 --> 00:04:20,000
+fits your question, then click Run report. Review the customer and dates before sharing. These filters determine which recorded activity appears in the statement.
+
+27
+00:04:20,000 --> 00:04:30,000
+Review charges, payments, and the remaining balance. The aging section helps identify amounts that are past due. Use source links where available to inspect the
+
+28
+00:04:30,000 --> 00:04:40,000
+records behind a number. You can print, save a PDF, or export when offered. Reconcile transactions before treating a report as confirmed bank activity.
+
+29
+00:04:40,000 --> 00:04:50,000
+Return to the reports menu and open Sales by customer. Compare the chart with the detailed table, and use consistent dates when comparing results. Practice the
+
+30
+00:04:50,000 --> 00:05:00,000
+same steps in the fictional demo. You have now followed a customer from their profile into invoicing and reporting. Your business. Your language. Online or offline.

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "price_1UJOlvPIBcPV4qmtjghEooQz",
+    "lookupKey": "novatek_starter_month_v2",
+    "product": "novatek_starter_v1",
+    "currency": "usd",
+    "amount": 3900,
+    "interval": "month"
+  },
+  {
+    "id": "price_1UJOm8PIBcPV4qmtdQ2Zr9oM",
+    "lookupKey": "novatek_starter_year_v2",
+    "product": "novatek_starter_v1",
+    "currency": "usd",
+    "amount": 39000,
+    "interval": "year"
+  },
+  {
+    "id": "price_1UJOnGPIBcPV4qmtboCoAzAu",
+    "lookupKey": "novatek_growth_month_v2",
+    "product": "novatek_growth_v1",
+    "currency": "usd",
+    "amount": 7900,
+    "interval": "month"
+  },
+  {
+    "id": "price_1UJOnXPIBcPV4qmt1Ng8xjCf",
+    "lookupKey": "novatek_growth_year_v2",
+    "product": "novatek_growth_v1",
+    "currency": "usd",
+    "amount": 79000,
+    "interval": "year"
+  },
+  {
+    "id": "price_1UJOncPIBcPV4qmtP8UOQfNA",
+    "lookupKey": "novatek_business_month_v2",
+    "product": "novatek_business_v1",
+    "currency": "usd",
+    "amount": 13900,
+    "interval": "month"
+  },
+  {
+    "id": "price_1UJOnhPIBcPV4qmtgAgygc78",
+    "lookupKey": "novatek_business_year_v2",
+    "product": "novatek_business_v1",
+    "currency": "usd",
+    "amount": 139000,
+    "interval": "year"
+  },
+  {
+    "id": "price_1UJOnmPIBcPV4qmtZ0GUdt6h",
+    "lookupKey": "novatek_team_month_v2",
+    "product": "novatek_team_v1",
+    "currency": "usd",
+    "amount": 24900,
+    "interval": "month"
+  },
+  {
+    "id": "price_1UJOnrPIBcPV4qmtvxMjzcGP",
+    "lookupKey": "novatek_team_year_v2",
+    "product": "novatek_team_v1",
+    "currency": "usd",
+    "amount": 249000,
+    "interval": "year"
+  }
+]

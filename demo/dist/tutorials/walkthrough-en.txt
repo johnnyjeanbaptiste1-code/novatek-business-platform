@@ -1,0 +1,44 @@
+Open your workspace
+Welcome to Nova Tek. This walkthrough uses the actual demo workspace and fictional data. Start by opening Clients in the left menu.
+
+Clients → New contact
+The client list brings your relationships together. Click New contact to open the customer form.
+
+Enter the customer details
+Enter the customer name, email and phone number. Here we use Alex Martin as a fictional example. Review your entries before saving.
+
+Review → Save
+Scroll down to the bottom of the form. Confirm the information, then click Save. The new contact is added to the client list.
+
+Search → View
+Search for Alex Martin to find the saved contact. Click View to open the connected customer profile.
+
+One connected customer profile
+The profile brings customer work together. Open the Documents tab to see the documents area without leaving this customer.
+
+Prepare an invoice
+Now click New invoice in the customer profile. Starting here keeps the invoice connected to the selected customer.
+
+Review the prefilled customer
+The invoice form has Alex selected. Check the customer details and due date, then scroll down to products and services.
+
+Choose items and quantities
+Choose an item from the catalog. This example uses a ninety-five dollar demo item. Change the quantity from one to two.
+
+Review the calculated total
+The total updates to one hundred ninety dollars. Review the items before creating an invoice. For this walkthrough, cancel this example without creating a bill.
+
+Accounting & Finance
+Open Accounting and Finance to see your financial workspace. Choose Reports and forecasts to explore your reports.
+
+Reports → Client statement
+The reports menu includes client statements and sales by customer. Open Client statement to review an individual customer balance.
+
+Choose the customer and dates
+Select a customer, a date range and the statement type. In this example we use Amélie Joseph. Click Run report.
+
+Review the statement
+The statement displays the selected customer and balance information. Review the report before using the print, PDF or export options.
+
+Sales by customer
+Sales by customer adds a chart and a detailed table. Compare customers visually, then review the figures below. Practice these steps in the fictional demo before using real business data.

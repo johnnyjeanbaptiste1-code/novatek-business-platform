@@ -1,0 +1,93 @@
+{
+  "links": [
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/",
+      "ms": 59,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/manifest.webmanifest",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/manifest.webmanifest",
+      "ms": 52
+    },
+    {
+      "url": "https://app.novatekbusinesssolutions.com/",
+      "status": 200,
+      "final": "https://app.novatekbusinesssolutions.com/",
+      "ms": 896,
+      "title": "NovaTek — Your business, beautifully connected"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/auth.html",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/auth",
+      "ms": 100,
+      "title": "NovaTek | Welcome to your workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/?demo=1&choose=1",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/?demo=1&choose=1",
+      "ms": 49,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/landing/contact.html",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/landing/contact",
+      "ms": 92,
+      "title": "Contact NovaTek"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/?view=CRM&demo=1",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/?view=CRM&demo=1",
+      "ms": 46,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/?view=Reports&demo=1",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/?view=Reports&demo=1",
+      "ms": 53,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/?view=Email&demo=1",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/?view=Email&demo=1",
+      "ms": 55,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/?view=Business%20Guardian&demo=1",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/?view=Business%20Guardian&demo=1",
+      "ms": 166,
+      "title": "NovaTek | Business workspace"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/landing/contact.html?reason=pricing",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/landing/contact?reason=pricing",
+      "ms": 96,
+      "title": "Contact NovaTek"
+    },
+    {
+      "url": "https://demo.novatekbusinesssolutions.com/landing/legal.html",
+      "status": 200,
+      "final": "https://demo.novatekbusinesssolutions.com/landing/legal",
+      "ms": 206,
+      "title": "NovaTek | Privacy, terms & trust"
+    }
+  ],
+  "auth": {
+    "configured": true,
+    "providers": [
+      "google"
+    ]
+  }
+}

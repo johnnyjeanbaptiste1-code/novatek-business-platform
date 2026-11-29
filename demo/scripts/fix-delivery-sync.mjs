@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+const file='dist/messages.js';let s=readFileSync(file,'utf8');
+const helper=`function updateMessageDelivery(id,patch){const record=state.messages?.find(m=>m.id===id);if(!record)throw Error('Message draft is no longer available.');Object.assign(record,patch,{updatedAt:new Date().toISOString()});save();return record}\n`;
+s=s.replace('async function reviewAutomatedMessage(){',helper+'async function reviewAutomatedMessage(){');
+s=s.replace("d.deliveryRequestId??=crypto.randomUUID();save();", "const current=state.messages?.find(m=>m.id===d.id);d.deliveryRequestId=current?.deliveryRequestId||d.deliveryRequestId||crypto.randomUUID();updateMessageDelivery(d.id,{deliveryRequestId:d.deliveryRequestId});");
+s=s.replace('d.deliveryId=result.id;d.deliveryStatus=result.status;save();','updateMessageDelivery(d.id,{deliveryId:result.id,deliveryStatus:result.status,deliveryError:result.error||null});');
+s=s.replace('d.deliveryStatus=result.status;d.deliveryError=result.error||null;save();','updateMessageDelivery(d.id,{deliveryStatus:result.status,deliveryError:result.error||null});');
+s=s.replace('d.deliveryStatus=result.status;save();','updateMessageDelivery(d.id,{deliveryStatus:result.status});');
+s=s.replace("${badge(m.status,m.status==='Draft'?'amber':'blue')}","${m.deliveryId?'':badge(m.status,m.status==='Draft'?'amber':'blue')}");
+writeFileSync(file,s);
+for(const p of ['dist/sw.js','dist/offline.js'])writeFileSync(p,readFileSync(p,'utf8').replaceAll('novatek-shell-v97','novatek-shell-v98'));

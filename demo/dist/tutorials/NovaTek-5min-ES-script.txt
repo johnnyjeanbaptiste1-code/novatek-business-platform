@@ -1,0 +1,44 @@
+00:00  Abra su espacio
+Bienvenido a Nova Tek. En cinco minutos vamos a añadir un cliente, preparar una factura y revisar informes de clientes. Este recorrido utiliza datos ficticios. Siga el puntero por el espacio de trabajo completo. Comience con Clientes en el menú izquierdo. Puede pausar el vídeo cuando quiera practicar.
+
+00:20  Clientes → Nuevo contacto
+La lista de clientes reúne sus relaciones comerciales. Antes de añadir a una persona, busque su nombre o correo para evitar duplicados. Para crear un cliente nuevo, haga clic en Nuevo contacto. La misma ficha podrá vincularse después con cotizaciones, citas, facturas, pagos y mensajes.
+
+00:40  Introduzca los datos
+Introduzca el nombre completo, el correo electrónico y el teléfono del cliente. Nuestro ejemplo es Alex Martin. Los campos obligatorios llevan un asterisco. También puede revisar información extraída de un documento o una fotografía. Compruebe cada dato antes de guardar. Una sugerencia automática no equivale a información verificada.
+
+01:00  Revise → Guarde
+Revise el formulario antes de continuar. Los campos opcionales pueden quedar vacíos cuando no sean pertinentes. Elija el estado del cliente y la persona responsable del seguimiento. Haga clic en Guardar cuando los datos sean correctos. Guardar crea una ficha de contacto, pero no envía ningún mensaje al cliente.
+
+01:20  Busque → Abra el perfil
+Escriba Alex Martin en la búsqueda de clientes. La lista muestra las coincidencias para encontrar a la persona adecuada. Compruebe el correo antes de abrir la ficha. Haga clic en Ver para entrar en el espacio del cliente, en lugar de crear otro contacto con el mismo nombre.
+
+01:40  Un perfil conectado
+El perfil reúne el trabajo relacionado con este cliente. Revise el saldo, las tareas abiertas y las interacciones recientes. Las pestañas organizan trabajos, documentos, mensajes y pagos. Seleccione Documentos para continuar. Estos enlaces ayudan a consultar los registros originales cuando necesita comprender un importe o una conversación anterior.
+
+02:00  Prepare una factura
+En la pestaña Documentos, seleccione Nueva factura. Comenzar desde el perfil mantiene el documento asociado al cliente elegido. También puede preparar primero una cotización si necesita aceptación. Revise el tipo de documento que está creando y evite emitir dos veces la misma factura por un solo trabajo.
+
+02:20  Revise el cliente seleccionado
+En la parte superior de la factura, confirme que Alex está seleccionado. Revise los datos de contacto, la fecha de emisión y el vencimiento. Si cambia de cliente, compruebe nuevamente los campos. Después baje a productos y servicios. No suponga que todos los campos opcionales se han completado automáticamente.
+
+02:40  Elija artículos y cantidades
+Seleccione un artículo en la lista de productos y servicios. Este ejemplo utiliza una batería portátil solar de sesenta y cinco dólares. Cambie la cantidad de uno a dos. El catálogo reduce la escritura repetida, pero debe revisar la descripción y el precio unitario antes de guardar la factura.
+
+03:00  Compruebe el total
+El total del ejemplo es ahora ciento treinta dólares, antes de otros ajustes. Revise cantidades, precios, descuentos e impuestos. Una factura preparada no demuestra que se haya recibido dinero. En este recorrido, elija Cancelar para salir del formulario sin crear una factura ni enviar nada a un cliente.
+
+03:20  Contabilidad y finanzas
+Abra Contabilidad y finanzas en el menú del espacio. Esta sección reúne ventas, cobros, gastos, contabilidad e informes. Comience con la pregunta que necesita responder: cuánto entró, quién debe dinero o qué vence pronto. Seleccione Informes y previsiones para continuar con nuestra demostración paso a paso.
+
+03:40  Informes → Estado de cuenta
+El menú incluye Estado de cuenta del cliente y Ventas por cliente. El estado explica la actividad y el saldo de una persona. Las ventas por cliente permiten comparar resultados. Abra primero el estado de cuenta. Recuerde que cambiar las fechas puede cambiar los totales sin modificar ninguna transacción.
+
+04:00  Seleccione cliente y fechas
+Seleccione el cliente y el período del estado de cuenta. Aquí usamos Amélie Joseph, una cliente ficticia existente. Elija el tipo de estado adecuado y haga clic en Generar informe. Revise el nombre y las fechas antes de compartirlo. Estos filtros determinan qué movimientos registrados aparecen en el resultado.
+
+04:20  Revise el estado de cuenta
+Revise cargos, pagos y saldo restante. La sección de antigüedad identifica importes vencidos. Utilice los enlaces disponibles para consultar los registros de origen. Puede imprimir, guardar un PDF o exportar cuando se ofrecen esas opciones. Concilie las operaciones antes de considerar un informe como actividad bancaria confirmada.
+
+04:40  Ventas por cliente
+Regrese a los informes y abra Ventas por cliente. Seleccione todos los clientes para comparar el gráfico con la tabla detallada. Mantenga fechas coherentes al comparar resultados. Practique estos pasos en la demostración ficticia. Ya recorrió el perfil, la facturación y los informes. Su negocio. Su idioma. Con o sin conexión.

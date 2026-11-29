@@ -1,0 +1,5 @@
+Synthetic narration generated locally with Piper TTS.
+English: LJSpeech medium, public-domain LJ Speech dataset (Keith Ito; voice training Bryce Beattie). https://keithito.com/LJ-Speech-Dataset/
+French: SIWIS medium, SIWIS French speech dataset, CC BY 4.0. https://datashare.is.ed.ac.uk/handle/10283/2353
+Voice models: https://huggingface.co/rhasspy/piper-voices
+Audio is synthesized from these models; no endorsement by the speakers or dataset authors is implied.

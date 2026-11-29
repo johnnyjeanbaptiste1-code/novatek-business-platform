@@ -1,0 +1,84 @@
+{
+  "mode": "live",
+  "account": "acct_1UEqbAAqiQW0Wv7z",
+  "priceVersion": "v2",
+  "pricingUpdatePending": false,
+  "prices": [
+    {
+      "id": "price_1UKitEAqiQW0Wv7znUGMWCGI",
+      "lookupKey": "novatek_starter_month_v2",
+      "product": "prod_VLPhIFEqq0wNa4",
+      "currency": "usd",
+      "amount": 3900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UKitKAqiQW0Wv7z0cXZPWpo",
+      "lookupKey": "novatek_starter_year_v2",
+      "product": "prod_VLPhIFEqq0wNa4",
+      "currency": "usd",
+      "amount": 39000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UKitQAqiQW0Wv7z26JXcoae",
+      "lookupKey": "novatek_growth_month_v2",
+      "product": "prod_VLPiO22giRVYZg",
+      "currency": "usd",
+      "amount": 7900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UKitcAqiQW0Wv7zpvevtOLp",
+      "lookupKey": "novatek_growth_year_v2",
+      "product": "prod_VLPiO22giRVYZg",
+      "currency": "usd",
+      "amount": 79000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UKituAqiQW0Wv7zASDa3u2C",
+      "lookupKey": "novatek_business_month_v2",
+      "product": "prod_VLPi1vD8DLGDTe",
+      "currency": "usd",
+      "amount": 13900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UKiu3AqiQW0Wv7ziy5dFmSj",
+      "lookupKey": "novatek_business_year_v2",
+      "product": "prod_VLPi1vD8DLGDTe",
+      "currency": "usd",
+      "amount": 139000,
+      "interval": "year"
+    },
+    {
+      "id": "price_1UKiuBAqiQW0Wv7zMyCa55Yi",
+      "lookupKey": "novatek_team_month_v2",
+      "product": "prod_VLPiQvrTkEQzrT",
+      "currency": "usd",
+      "amount": 24900,
+      "interval": "month"
+    },
+    {
+      "id": "price_1UKiuHAqiQW0Wv7zEBi0AnEy",
+      "lookupKey": "novatek_team_year_v2",
+      "product": "prod_VLPiQvrTkEQzrT",
+      "currency": "usd",
+      "amount": 249000,
+      "interval": "year"
+    }
+  ],
+  "privatePrices": [
+    {
+      "id": "price_1UMX0tAqiQW0Wv7zL7LkHlV2",
+      "product": "prod_VLPi1vD8DLGDTe",
+      "lookupKey": "novatek_business_year_best_immigration_private_v1",
+      "amount": 500,
+      "currency": "usd",
+      "interval": "year",
+      "allowedUserId": "e147d871-5e67-491a-b0db-77d407fd311b",
+      "label": "Best Immigration Services Inc. — private annual Business plan"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "tesseract.js": "6.0.1",
+  "tesseract.js-core": "6.1.2",
+  "pdfjs-dist": "6.3.289",
+  "@tesseract.js-data/eng": "1.0.0",
+  "@tesseract.js-data/fra": "1.0.0",
+  "@tesseract.js-data/spa": "1.0.0"
+}

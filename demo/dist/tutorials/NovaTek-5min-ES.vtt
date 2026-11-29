@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.000
+Bienvenido a Nova Tek. En cinco minutos vamos a añadir un cliente, preparar una factura y revisar informes de clientes. Este recorrido utiliza datos
+
+2
+00:00:10.000 --> 00:00:20.000
+ficticios. Siga el puntero por el espacio de trabajo completo. Comience con Clientes en el menú izquierdo. Puede pausar el vídeo cuando quiera practicar.
+
+3
+00:00:20.000 --> 00:00:30.000
+La lista de clientes reúne sus relaciones comerciales. Antes de añadir a una persona, busque su nombre o correo para evitar duplicados. Para
+
+4
+00:00:30.000 --> 00:00:40.000
+crear un cliente nuevo, haga clic en Nuevo contacto. La misma ficha podrá vincularse después con cotizaciones, citas, facturas, pagos y mensajes.
+
+5
+00:00:40.000 --> 00:00:50.000
+Introduzca el nombre completo, el correo electrónico y el teléfono del cliente. Nuestro ejemplo es Alex Martin. Los campos obligatorios llevan un asterisco. También
+
+6
+00:00:50.000 --> 00:01:00.000
+puede revisar información extraída de un documento o una fotografía. Compruebe cada dato antes de guardar. Una sugerencia automática no equivale a información verificada.
+
+7
+00:01:00.000 --> 00:01:10.000
+Revise el formulario antes de continuar. Los campos opcionales pueden quedar vacíos cuando no sean pertinentes. Elija el estado del cliente y la persona responsable
+
+8
+00:01:10.000 --> 00:01:20.000
+del seguimiento. Haga clic en Guardar cuando los datos sean correctos. Guardar crea una ficha de contacto, pero no envía ningún mensaje al cliente.
+
+9
+00:01:20.000 --> 00:01:30.000
+Escriba Alex Martin en la búsqueda de clientes. La lista muestra las coincidencias para encontrar a la persona adecuada. Compruebe el correo antes de
+
+10
+00:01:30.000 --> 00:01:40.000
+abrir la ficha. Haga clic en Ver para entrar en el espacio del cliente, en lugar de crear otro contacto con el mismo nombre.
+
+11
+00:01:40.000 --> 00:01:50.000
+El perfil reúne el trabajo relacionado con este cliente. Revise el saldo, las tareas abiertas y las interacciones recientes. Las pestañas organizan trabajos, documentos,
+
+12
+00:01:50.000 --> 00:02:00.000
+mensajes y pagos. Seleccione Documentos para continuar. Estos enlaces ayudan a consultar los registros originales cuando necesita comprender un importe o una conversación anterior.
+
+13
+00:02:00.000 --> 00:02:10.000
+En la pestaña Documentos, seleccione Nueva factura. Comenzar desde el perfil mantiene el documento asociado al cliente elegido. También puede preparar primero una cotización
+
+14
+00:02:10.000 --> 00:02:20.000
+si necesita aceptación. Revise el tipo de documento que está creando y evite emitir dos veces la misma factura por un solo trabajo.
+
+15
+00:02:20.000 --> 00:02:30.000
+En la parte superior de la factura, confirme que Alex está seleccionado. Revise los datos de contacto, la fecha de emisión y el vencimiento. Si
+
+16
+00:02:30.000 --> 00:02:40.000
+cambia de cliente, compruebe nuevamente los campos. Después baje a productos y servicios. No suponga que todos los campos opcionales se han completado automáticamente.
+
+17
+00:02:40.000 --> 00:02:50.000
+Seleccione un artículo en la lista de productos y servicios. Este ejemplo utiliza una batería portátil solar de sesenta y cinco dólares. Cambie la cantidad
+
+18
+00:02:50.000 --> 00:03:00.000
+de uno a dos. El catálogo reduce la escritura repetida, pero debe revisar la descripción y el precio unitario antes de guardar la factura.
+
+19
+00:03:00.000 --> 00:03:10.000
+El total del ejemplo es ahora ciento treinta dólares, antes de otros ajustes. Revise cantidades, precios, descuentos e impuestos. Una factura preparada no demuestra
+
+20
+00:03:10.000 --> 00:03:20.000
+que se haya recibido dinero. En este recorrido, elija Cancelar para salir del formulario sin crear una factura ni enviar nada a un cliente.
+
+21
+00:03:20.000 --> 00:03:30.000
+Abra Contabilidad y finanzas en el menú del espacio. Esta sección reúne ventas, cobros, gastos, contabilidad e informes. Comience con la pregunta que
+
+22
+00:03:30.000 --> 00:03:40.000
+necesita responder: cuánto entró, quién debe dinero o qué vence pronto. Seleccione Informes y previsiones para continuar con nuestra demostración paso a paso.
+
+23
+00:03:40.000 --> 00:03:50.000
+El menú incluye Estado de cuenta del cliente y Ventas por cliente. El estado explica la actividad y el saldo de una persona. Las ventas
+
+24
+00:03:50.000 --> 00:04:00.000
+por cliente permiten comparar resultados. Abra primero el estado de cuenta. Recuerde que cambiar las fechas puede cambiar los totales sin modificar ninguna transacción.
+
+25
+00:04:00.000 --> 00:04:10.000
+Seleccione el cliente y el período del estado de cuenta. Aquí usamos Amélie Joseph, una cliente ficticia existente. Elija el tipo de estado adecuado y
+
+26
+00:04:10.000 --> 00:04:20.000
+haga clic en Generar informe. Revise el nombre y las fechas antes de compartirlo. Estos filtros determinan qué movimientos registrados aparecen en el resultado.
+
+27
+00:04:20.000 --> 00:04:30.000
+Revise cargos, pagos y saldo restante. La sección de antigüedad identifica importes vencidos. Utilice los enlaces disponibles para consultar los registros de origen. Puede
+
+28
+00:04:30.000 --> 00:04:40.000
+imprimir, guardar un PDF o exportar cuando se ofrecen esas opciones. Concilie las operaciones antes de considerar un informe como actividad bancaria confirmada.
+
+29
+00:04:40.000 --> 00:04:50.000
+Regrese a los informes y abra Ventas por cliente. Seleccione todos los clientes para comparar el gráfico con la tabla detallada. Mantenga fechas coherentes al comparar
+
+30
+00:04:50.000 --> 00:05:00.000
+resultados. Practique estos pasos en la demostración ficticia. Ya recorrió el perfil, la facturación y los informes. Su negocio. Su idioma. Con o sin conexión.

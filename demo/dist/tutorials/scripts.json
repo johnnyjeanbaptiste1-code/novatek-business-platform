@@ -1,0 +1,166 @@
+{
+  "en": [
+    [
+      "Welcome to NovaTek",
+      "Your business. Your language. Online or offline.",
+      "Explore with fictional data.",
+      [
+        "Start with the free fictional demo. No real messages or payments are created.",
+        "Use Today for priorities, Clients for relationships, and Money for finances.",
+        "This illustrated tour shows the workflow; your screen varies by industry and role."
+      ]
+    ],
+    [
+      "Set up your business",
+      "Settings → Company information",
+      "Choose your industry and category.",
+      [
+        "Enter your business name, email, phone and addresses in Settings.",
+        "Choose an industry and business category. Review the suggested menus and catalog.",
+        "Save your profile. Check currency and time zone before preparing financial records."
+      ]
+    ],
+    [
+      "Add a customer once",
+      "Clients → New contact",
+      "Alex Martin · alex@example.test",
+      [
+        "Search first to avoid duplicates. Then choose New contact.",
+        "Enter name, email and phone. Review any information extracted from a document.",
+        "Save Alex. Select this existing customer in later forms to prefill contact details."
+      ]
+    ],
+    [
+      "Know what needs attention",
+      "Today → Review",
+      "Urgent tasks and unpaid invoices first.",
+      [
+        "Review urgent tasks and overdue invoices in Today. Expand the list when needed.",
+        "Open a customer profile to see linked work, documents, messages and payments.",
+        "Choose the next action. Shortcuts can be customized for your role and industry."
+      ]
+    ],
+    [
+      "Prepare a quote and invoice",
+      "Money → Sales & collections",
+      "2 × $125 − $25 = $225 before tax",
+      [
+        "Select Alex and add two services at $125 each. Review the $25 discount and tax.",
+        "Save the quote. After acceptance, convert it to an invoice once and review it.",
+        "Check the due date, recipient and payment link before sharing. A quote is not payment."
+      ]
+    ],
+    [
+      "Record and review money",
+      "Money → Payments → Reports",
+      "Payment $100 · Remaining $125",
+      [
+        "Record a $100 payment against the $225 invoice. The remaining balance is $125.",
+        "Review the recipient and prepare a confirmation message if needed. Avoid duplicate entries.",
+        "Open Accounting or Reports under Money. Recorded payments are not bank verification."
+      ]
+    ],
+    [
+      "Follow up in their language",
+      "Client → Message / Follow up",
+      "English interface · French message",
+      [
+        "Choose the customer, a template and Email, SMS or WhatsApp.",
+        "Select the recipient language independently of your interface language. Review the signature.",
+        "Sending requires an available connection. A saved draft is not delivered; check status."
+      ]
+    ],
+    [
+      "Keep going through interruptions",
+      "Offline Center → Synchronization",
+      "Prepare online. Verify after reconnecting.",
+      [
+        "Sign in online on your own device. Check offline readiness before relying on saved records.",
+        "During an interruption, supported records stay local. Sending and checkout require internet.",
+        "Reconnect and check synchronization and conflicts. Find this tutorial under More → User Guide."
+      ]
+    ]
+  ],
+  "fr": [
+    [
+      "Bienvenue dans NovaTek",
+      "Votre entreprise. Votre langue. En ligne ou hors connexion.",
+      "Explorez avec des données fictives.",
+      [
+        "Commencez avec la démo fictive gratuite. Aucun message réel ni paiement réel n’est créé.",
+        "Utilisez Aujourd’hui pour les priorités, Clients pour les relations et Finances pour les comptes.",
+        "Ce parcours illustré présente les étapes. Les écrans varient selon votre secteur et votre rôle."
+      ]
+    ],
+    [
+      "Configurez votre entreprise",
+      "Paramètres → Informations de l’entreprise",
+      "Choisissez le secteur et la catégorie.",
+      [
+        "Renseignez le nom, l’adresse, le téléphone et l’adresse e-mail de votre entreprise.",
+        "Choisissez votre secteur et votre catégorie. Examinez les menus et le catalogue proposés.",
+        "Enregistrez. Vérifiez la devise et le fuseau horaire avant de préparer des documents financiers."
+      ]
+    ],
+    [
+      "Ajoutez le client une seule fois",
+      "Clients → Nouveau contact",
+      "Alex Martin · alex@example.test",
+      [
+        "Recherchez d’abord le client pour éviter les doublons. Choisissez ensuite Nouveau contact.",
+        "Saisissez le nom, l’adresse e-mail et le téléphone. Vérifiez toute information extraite d’un document.",
+        "Enregistrez Alex. Sélectionnez ce contact dans les formulaires suivants pour préremplir ses coordonnées."
+      ]
+    ],
+    [
+      "Repérez les priorités",
+      "Aujourd’hui → Examiner",
+      "Tâches urgentes et factures impayées.",
+      [
+        "Consultez les tâches urgentes et les factures en retard. Développez la liste si nécessaire.",
+        "Ouvrez la fiche du client pour voir ses travaux, documents, messages et paiements liés.",
+        "Choisissez la prochaine action. Personnalisez les raccourcis selon votre rôle et votre secteur."
+      ]
+    ],
+    [
+      "Préparez le devis et la facture",
+      "Finances → Ventes et encaissements",
+      "2 × 125 $ − 25 $ = 225 $ avant taxe",
+      [
+        "Sélectionnez Alex et deux services à 125 dollars chacun. Vérifiez la remise de 25 dollars et la taxe.",
+        "Enregistrez le devis. Après acceptation, convertissez-le une seule fois en facture, puis vérifiez-la.",
+        "Vérifiez l’échéance, le destinataire et le lien de paiement avant l’envoi. Un devis n’est pas un paiement."
+      ]
+    ],
+    [
+      "Enregistrez et vérifiez les montants",
+      "Finances → Paiements → Rapports",
+      "Paiement : 100 $ · Solde : 125 $",
+      [
+        "Enregistrez un paiement de 100 dollars sur la facture de 225 dollars. Le solde est de 125 dollars.",
+        "Vérifiez le destinataire et préparez une confirmation si nécessaire. Évitez les écritures en double.",
+        "Ouvrez Comptabilité ou Rapports dans Finances. Un paiement enregistré ne constitue pas une vérification bancaire."
+      ]
+    ],
+    [
+      "Communiquez dans sa langue",
+      "Client → Message / Suivi",
+      "Interface anglaise · Message français",
+      [
+        "Choisissez le client, un modèle et le canal : e-mail, SMS ou WhatsApp.",
+        "Sélectionnez la langue du destinataire, indépendamment de celle de l’interface. Vérifiez la signature.",
+        "L’envoi nécessite une connexion disponible. Un brouillon n’est pas un message livré : vérifiez le statut."
+      ]
+    ],
+    [
+      "Continuez malgré les interruptions",
+      "Centre hors connexion → Synchronisation",
+      "Préparez en ligne. Vérifiez au retour du réseau.",
+      [
+        "Connectez-vous sur votre appareil personnel. Vérifiez la disponibilité hors connexion avant de vous y fier.",
+        "Pendant une coupure, les données prises en charge restent locales. Les envois et paiements nécessitent internet.",
+        "Au retour du réseau, vérifiez la synchronisation et les conflits. Retrouvez la vidéo dans Plus → Guide utilisateur."
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+1. Welcome to NovaTek
+Start with the free fictional demo. No real messages or payments are created.
+Use Today for priorities, Clients for relationships, and Money for finances.
+This illustrated tour shows the workflow; your screen varies by industry and role.
+
+2. Set up your business
+Enter your business name, email, phone and addresses in Settings.
+Choose an industry and business category. Review the suggested menus and catalog.
+Save your profile. Check currency and time zone before preparing financial records.
+
+3. Add a customer once
+Search first to avoid duplicates. Then choose New contact.
+Enter name, email and phone. Review any information extracted from a document.
+Save Alex. Select this existing customer in later forms to prefill contact details.
+
+4. Know what needs attention
+Review urgent tasks and overdue invoices in Today. Expand the list when needed.
+Open a customer profile to see linked work, documents, messages and payments.
+Choose the next action. Shortcuts can be customized for your role and industry.
+
+5. Prepare a quote and invoice
+Select Alex and add two services at $125 each. Review the $25 discount and tax.
+Save the quote. After acceptance, convert it to an invoice once and review it.
+Check the due date, recipient and payment link before sharing. A quote is not payment.
+
+6. Record and review money
+Record a $100 payment against the $225 invoice. The remaining balance is $125.
+Review the recipient and prepare a confirmation message if needed. Avoid duplicate entries.
+Open Accounting or Reports under Money. Recorded payments are not bank verification.
+
+7. Follow up in their language
+Choose the customer, a template and Email, SMS or WhatsApp.
+Select the recipient language independently of your interface language. Review the signature.
+Sending requires an available connection. A saved draft is not delivered; check status.
+
+8. Keep going through interruptions
+Sign in online on your own device. Check offline readiness before relying on saved records.
+During an interruption, supported records stay local. Sending and checkout require internet.
+Reconnect and check synchronization and conflicts. Find this tutorial under More → User Guide.

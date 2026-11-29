@@ -1,0 +1,11 @@
+# app.novatekbusinesssolutions.com
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# ChatGPT search access; this does not change GPTBot's separate settings.
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+Sitemap: https://app.novatekbusinesssolutions.com/sitemap.xml

@@ -1,0 +1,14 @@
+dist/client/
+dist/server/
+dist/.openai/
+*.sqlite*
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+.npm-cache/
+
+.video-tools/
+node_modules.previous/

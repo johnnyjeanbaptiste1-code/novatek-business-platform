@@ -1,0 +1,39 @@
+Client statement|Relevé client|Relve kliyan|Estado de cuenta del cliente
+Sales by customer|Ventes par client|Vant pa kliyan|Ventas por cliente
+Based on saved invoices and dated payments.|D’après les factures enregistrées et les paiements datés.|Dapre fakti sove ak peman ki gen dat.|Basado en facturas guardadas y pagos fechados.
+Customer|Client|Kliyan|Cliente
+From|Du|Depi|Desde
+As of|Au|Jiska|Al
+All customers|Tous les clients|Tout kliyan|Todos los clientes
+Select a customer|Choisir un client|Chwazi yon kliyan|Selecciona un cliente
+Statement type|Type de relevé|Kalite relve|Tipo de estado
+Balance forward|Solde reporté|Balans anvan|Saldo anterior
+Open items|Factures ouvertes|Fakti ki poko peye|Partidas pendientes
+Transactions|Transactions|Tranzaksyon|Transacciones
+Report view|Vue du rapport|Fason pou wè rapò|Vista del informe
+Summary|Résumé|Rezime|Resumen
+Detail|Détail|Detay|Detalle
+Run report|Afficher le rapport|Montre rapò|Generar informe
+Start date must not be after end date.|La date de début doit précéder ou égaler la date de fin.|Dat kòmansman pa dwe apre dat fen.|La fecha inicial no debe ser posterior a la final.
+Select a customer to prepare a statement.|Choisissez un client pour préparer son relevé.|Chwazi yon kliyan pou prepare relve li.|Selecciona un cliente para preparar su estado.
+Current saved records only; not an audited historical ledger. Credits, refunds and unallocated payments are not included.|Données actuelles enregistrées uniquement ; pas un grand livre historique audité. Avoirs, remboursements et paiements non affectés exclus.|Se dosye aktyèl sove sèlman; se pa yon liv kont istorik verifye. Nòt kredi, ranbousman ak peman ki pa asiyen pa ladan l.|Solo registros guardados actuales; no es un libro histórico auditado. No incluye notas de crédito, reembolsos ni pagos sin asignar.
+Review missing dates, currency differences or paid invoices without matching payment records:|Vérifiez les dates manquantes, devises différentes ou factures payées sans paiement correspondant :|Verifye dat ki manke, lajan diferan oswa fakti peye san dosye peman ki koresponn:|Revisa fechas ausentes, monedas distintas o facturas pagadas sin pagos correspondientes:
+Invoice total|Total facturé|Total fakti|Total facturado
+Balance|Solde|Balans|Saldo
+Reference|Référence|Referans|Referencia
+Charges|Montants facturés|Montan fakti|Cargos
+Running balance|Solde progressif|Balans pwogresif|Saldo acumulado
+Invoice count|Nombre de factures|Kantite fakti|Número de facturas
+Sales before tax|Ventes hors taxes|Vant san taks|Ventas sin impuestos
+Closing balance|Solde final|Balans final|Saldo final
+Opening balance|Solde initial|Balans kòmansman|Saldo inicial
+Customer credit|Crédit client|Kredi kliyan|Crédito del cliente
+Invoice-date sales, after discounts and before tax. Payments and balances apply to those invoices through the end date; this is not a cash-basis sales report.|Ventes à la date de facture, après remises et hors taxes. Paiements et soldes de ces factures jusqu’à la date de fin ; ce rapport n’est pas établi sur les encaissements.|Vant selon dat fakti, apre rabè epi san taks. Peman ak balans se pou fakti sa yo jiska dat fen; rapò sa a pa baze sou lajan ki antre sèlman.|Ventas por fecha de factura, después de descuentos y sin impuestos. Pagos y saldos de esas facturas hasta la fecha final; no es un informe de ventas por caja.
+Balance aging|Ancienneté des soldes|Laj balans yo|Antigüedad de saldos
+1–30 days|1 à 30 jours|1–30 jou|1–30 días
+31–60 days|31 à 60 jours|31–60 jou|31–60 días
+61–90 days|61 à 90 jours|61–90 jou|61–90 días
+Over 90 days|Plus de 90 jours|Plis pase 90 jou|Más de 90 días
+No due date|Sans échéance|Pa gen dat limit|Sin vencimiento
+Invoice detail|Détail des factures|Detay fakti|Detalle de facturas
+No matching invoices.|Aucune facture correspondante.|Pa gen fakti ki koresponn.|No hay facturas coincidentes.

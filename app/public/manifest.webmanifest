@@ -1,0 +1,12 @@
+{
+  "name": "NovaTek AI Business",
+  "short_name": "NovaTek AI",
+  "description": "Your AI Business Operating System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#075fd8",
+  "icons": [
+    { "src": "/novatek-logo.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "senderName": "NovaTek Business Solutions",
+  "senderEmail": "info@novatekbusinesssolutions.com",
+  "replyTo": "info@novatekbusinesssolutions.com",
+  "provider": "resend",
+  "domainId": "e3f77158-9a6c-405a-bcd1-c08e0e7fddd4",
+  "domainStatus": "verified",
+  "sendingActivated": false,
+  "openTracking": false,
+  "clickTracking": false,
+  "receiving": "disabled",
+  "dnsRecordsSaved": true,
+  "dnsTtlSeconds": 3600,
+  "verificationCheckedAt": "2026-09-24"
+}

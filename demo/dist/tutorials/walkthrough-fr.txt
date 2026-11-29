@@ -1,0 +1,44 @@
+Ouvrir votre espace
+Bienvenue dans Nova Tek. Ce tutoriel utilise le véritable espace de démonstration et des données fictives. Commencez par ouvrir Clients dans le menu de gauche.
+
+Clients → Nouveau contact
+La liste des clients regroupe vos relations. Cliquez sur Nouveau contact pour ouvrir la fiche de saisie.
+
+Saisir les coordonnées
+Saisissez le nom, l’adresse e-mail et le téléphone du client. Nous utilisons Camille Martin comme exemple fictif. Vérifiez les informations avant de les enregistrer.
+
+Vérifier → Enregistrer
+Descendez au bas du formulaire. Vérifiez les informations, puis cliquez sur Enregistrer. Le nouveau contact apparaît dans votre liste.
+
+Rechercher → Consulter
+Recherchez Camille Martin pour retrouver le contact enregistré. Cliquez sur Consulter pour ouvrir sa fiche client.
+
+Une fiche client connectée
+La fiche rassemble les activités du client. Ouvrez l’onglet Documents pour accéder à cette rubrique sans quitter le client.
+
+Préparer une facture
+Cliquez maintenant sur Nouvelle facture dans la fiche client. Cette action conserve le lien entre la facture et le client sélectionné.
+
+Vérifier le client prérempli
+Camille est déjà sélectionnée dans le formulaire de facture. Vérifiez ses coordonnées et l’échéance, puis descendez vers les produits et services.
+
+Choisir les articles et quantités
+Sélectionnez un article du catalogue. Notre exemple utilise un article fictif à quatre-vingt-quinze dollars. Passez la quantité de un à deux.
+
+Vérifier le total calculé
+Le total passe à cent quatre-vingt-dix dollars. Vérifiez les articles avant de créer une facture. Pour ce tutoriel, annulez cet exemple sans créer de facture.
+
+Comptabilité et finances
+Ouvrez Comptabilité et finances pour accéder à votre espace financier. Choisissez Rapports et prévisions pour consulter vos états.
+
+Rapports → Relevé client
+Le menu comprend les relevés clients et les ventes par client. Ouvrez Relevé client pour examiner le solde d’un client.
+
+Choisir le client et les dates
+Sélectionnez un client, une période et un type de relevé. Cet exemple utilise Amélie Joseph. Cliquez sur Afficher le rapport.
+
+Vérifier le relevé
+Le relevé présente les opérations et le solde du client. Vérifiez les montants avant d’imprimer, d’enregistrer en PDF ou d’exporter le rapport.
+
+Ventes par client
+Le rapport des ventes par client propose un graphique et un tableau détaillé. Comparez les clients visuellement, puis examinez les chiffres. Entraînez-vous dans la démonstration fictive avant d’utiliser vos données réelles.
