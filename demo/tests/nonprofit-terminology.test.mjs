@@ -12,7 +12,7 @@ test('organization terminology is limited to nonprofit industries and preserves 
   assert.ok(resolvePackage(industry).reports.includes('Profit & loss'));
   assert.ok(resolvePackage(industry).routes.includes('Pipeline'));
  }
- for(const industry of ['Retail','Immigration services','Beauty & personal care'])for(const key of Object.keys(organizationTerms))assert.equal(organizationTerm(key,industry),key);
+ for(const industry of ['Retail','Tax preparation','Beauty & personal care'])for(const key of Object.keys(organizationTerms))assert.equal(organizationTerm(key,industry),key);
  assert.equal(organizationTerm('Custom fundraiser name','Churches & faith organizations'),'Custom fundraiser name');
 });
 test('contextual display translates in all languages and switches back without changing record identifiers',()=>{

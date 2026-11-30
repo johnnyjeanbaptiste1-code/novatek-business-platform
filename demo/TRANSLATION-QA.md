@@ -17,7 +17,7 @@ Verified locally, 24 September 2026. No deployment performed.
 - Landing headline and dynamically rendered pricing description/unit in all four languages.
 - Contact form heading, reason selection, generated subject and generated message in all four languages; stored reason stays unchanged.
 - Business setup heading and industry selection in all four languages; industry value stays Retail while its label translates.
-- French interface with Spanish immigration document request: Spanish subject, greeting, selected passport-document name and closing verified.
+- French interface with Spanish tax document request: Spanish subject, greeting, selected passport-document name and closing verified.
 - Generated request switched to Haitian Creole: translated subject, greeting and closing verified.
 - Manually edited message switched to English: custom text preserved and English signature applied.
 

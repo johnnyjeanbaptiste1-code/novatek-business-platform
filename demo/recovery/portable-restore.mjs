@@ -1,5 +1,5 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
-import {unseal,from64} from '../worker/private-cases.js';import {restoreBundle} from './restore-check.mjs';
+import {unseal,from64} from '../worker/vault.js';import {restoreBundle} from './restore-check.mjs';
 export async function restorePortable(envelope,privatePem,destination){
  if(envelope?.format!=='novatek-portable-recovery-v1'||typeof envelope.wrappedKey!=='string'||typeof envelope.payload!=='string')throw Error('Invalid portable recovery file');
  if(fs.existsSync(destination))throw Error('Recovery destination must not exist');

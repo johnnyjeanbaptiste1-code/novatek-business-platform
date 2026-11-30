@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {DatabaseSync} from 'node:sqlite';
-import {seal,unseal,to64} from '../worker/private-cases.js';import {capturePortableRecovery,portablePublicKey} from '../worker/portable-recovery.js';import {restorePortable} from '../recovery/portable-restore.mjs';
+import {seal,unseal,to64} from '../worker/vault.js';import {capturePortableRecovery,portablePublicKey} from '../worker/portable-recovery.js';import {restorePortable} from '../recovery/portable-restore.mjs';
 const pem=(type,der)=>`-----BEGIN ${type}-----\n${to64(new Uint8Array(der))}\n-----END ${type}-----`;
 async function keys(bits=3072){const k=await crypto.subtle.generateKey({name:'RSA-OAEP',modulusLength:bits,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['encrypt','decrypt']);return {public:pem('PUBLIC KEY',await crypto.subtle.exportKey('spki',k.publicKey)),private:pem('PRIVATE KEY',await crypto.subtle.exportKey('pkcs8',k.privateKey))}}
 test('portable backup restores private objects without exporting or changing production key',async()=>{

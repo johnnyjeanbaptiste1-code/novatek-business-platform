@@ -14,14 +14,9 @@ try{
  await p.evaluate(()=>navigate('Products & services'));
  await p.locator('#catalog-industry').waitFor();
  if(await p.locator('#catalog-industry option').count()<20)throw Error('Combined catalog industries missing');
- await p.evaluate(()=>navigate('Immigration forms'));await p.getByRole('heading',{name:'Immigration forms',exact:true}).waitFor();
- if((await p.locator('#view').innerText()).includes('Choose Immigration services in the industry selector'))throw Error('Forms inaccessible');
  await p.evaluate(()=>navigate('Tax returns'));await p.locator('[data-action=new-engagement]').click();
  await p.locator('#modal [name=name]').fill('Multi-services tax intake');
  console.log('Tax engagement form opens in combined category.');
- await p.locator('#modal [data-action=close]').first().click();
- await p.evaluate(()=>navigate('Cases'));await p.getByRole('heading',{name:'Client services',exact:true}).waitFor();
- await p.locator('[data-admin-service]').first().click();await p.getByRole('heading',{name:'Administrative summary'}).waitFor();
  await p.locator('#modal [data-action=close]').first().click();
  await p.evaluate(()=>navigate('More'));await p.screenshot({path:'output/multi-services-platform.png',fullPage:true});
  await p.setViewportSize({width:390,height:844});await p.screenshot({path:'output/multi-services-mobile.png',fullPage:true});

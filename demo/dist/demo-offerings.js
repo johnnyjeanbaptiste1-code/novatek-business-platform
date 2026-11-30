@@ -11,7 +11,6 @@ export const offerings=[
  ['electrician','Electrician','Bright Spark Electrical','Construction & trades','Electrician'],
  ['mechanic','Independent mechanic','Reliable Road Auto Care','Automotive','Independent mechanic'],
  ['tax','Tax preparation','Clear Ledger Tax Services','Tax preparation','Individual returns'],
- ['immigration','Immigration services','New Path Document Services','Immigration services','Immigration forms'],
  ['grocery','Grocery supermarket','Fresh Basket Market','Food & beverage','Packaged products']
 ].map(([id,label,company,industry,category])=>({id,label,company,industry,category}));
 export const ownerOfferings=[{id:'church',label:'Nonprofit / church',company:'Hope Community Church',industry:'Churches & faith organizations',category:'Churches'}];

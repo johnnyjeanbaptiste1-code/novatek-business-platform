@@ -13,10 +13,6 @@ const trustHTML=readFileSync('dist/landing/trust.html','utf8');
 worker=worker.replace("const url=new URL(request.url);","const url=new URL(request.url);if(['/landing/trust','/landing/trust.html','/landing/trust/'].includes(url.pathname))return new Response("+JSON.stringify(trustHTML)+",{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}});");
 const legalHTML=readFileSync('dist/landing/legal.html','utf8');
 worker=worker.replace("const url=new URL(request.url);","const url=new URL(request.url);if(['/landing/legal','/landing/legal.html','/landing/legal/'].includes(url.pathname))return new Response("+JSON.stringify(legalHTML)+",{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}});");
-// Serve engagement aliases directly, avoiding static-host HTML redirects.
-const engagementHTML=readFileSync('dist/landing/best-immigration-engagement.html','utf8');
-const engagementText=readFileSync('dist/landing/Best-Immigration-Engagement.txt','utf8');
-worker=worker.replace("const url=new URL(request.url);","const url=new URL(request.url);if(['/landing/best-immigration-engagement','/landing/best-immigration-engagement.html','/landing/best-immigration-engagement/','/landing/Best-Immigration-Engagement.txt'].includes(url.pathname)){if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});const textDownload=url.pathname.endsWith('.txt');return new Response(request.method==='HEAD'?null:textDownload?"+JSON.stringify(engagementText)+":"+JSON.stringify(engagementHTML)+",{headers:{'Content-Type':textDownload?'text/plain; charset=utf-8':'text/html; charset=utf-8','Cache-Control':'no-cache','X-Content-Type-Options':'nosniff',...(textDownload?{'Content-Disposition':'attachment; filename=\"Best-Immigration-Engagement.txt\"'}:{})}});}");
 // This host serves static HTML before the Worker and does not apply _headers.
 // Route HTML through the same security wrapper as APIs; keep other assets static.
 const hostedHtml={},htmlFiles=[];

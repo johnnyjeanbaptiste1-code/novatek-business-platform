@@ -1126,168 +1126,6 @@ export const knowledge = [
     "reviewed": "2026-10-15"
   },
   {
-    "id": "NTK-0034",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Can a scanner read a person's passport information?",
-        "body": "A barcode scanner reads supported codes; it does not generally extract all printed passport information. Use an approved document/photo capture workflow and review every extracted field."
-      },
-      "fr": {
-        "title": "Un scanner peut-il lire les informations d’un passeport ?",
-        "body": "Un lecteur de codes-barres lit les codes compatibles. Il n’extrait généralement pas toutes les informations imprimées d’un passeport. Utilisez un processus approuvé de capture de documents ou de photos et vérifiez chaque champ extrait."
-      },
-      "ht": {
-        "title": "Èske yon eskanè ka li enfòmasyon ki sou yon paspò?",
-        "body": "Yon lektè kòdba li kòd ki sipòte yo. An jeneral, li pa ekstrè tout enfòmasyon ki enprime sou yon paspò. Sèvi ak yon pwosesis apwouve pou pran dokiman oswa foto epi verifye chak chan li ekstrè."
-      },
-      "es": {
-        "title": "¿Un escáner puede leer la información de un pasaporte?",
-        "body": "Un lector de códigos de barras lee códigos compatibles; normalmente no extrae toda la información impresa de un pasaporte. Use un proceso aprobado de captura de documentos o fotografías y revise cada campo extraído."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0035",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Can one document belong to several people?",
-        "body": "Yes, the case workflow supports a primary document owner and additional linked people and forms. Select the right associations and separately review which extracted facts belong to each person."
-      },
-      "fr": {
-        "title": "Un document peut-il être lié à plusieurs personnes ?",
-        "body": "Oui. Le dossier permet de sélectionner un titulaire principal du document, ainsi que d’autres personnes et formulaires liés. Choisissez les bonnes associations et vérifiez séparément les faits extraits qui appartiennent à chaque personne."
-      },
-      "ht": {
-        "title": "Èske yon dokiman ka lye ak plizyè moun?",
-        "body": "Wi. Nan dosye a, ou ka chwazi moun prensipal dokiman an pou li a, ansanm ak lòt moun ak fòm ki lye avè l. Chwazi bon lyen yo epi verifye apa ki enfòmasyon ki konsène chak moun."
-      },
-      "es": {
-        "title": "¿Un documento puede estar vinculado a varias personas?",
-        "body": "Sí. El expediente admite un titular principal del documento y otras personas y formularios vinculados. Elija las asociaciones correctas y revise por separado qué datos extraídos corresponden a cada persona."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0036",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Will the platform file immigration forms for me?",
-        "body": "Do not assume automatic e-filing. The reviewed workflow prepares and reviews supported drafts. Form edition, eligibility, evidence, fees, signatures, deadlines and submission method need independent verification."
-      },
-      "fr": {
-        "title": "La plateforme dépose-t-elle les formulaires d’immigration pour moi ?",
-        "body": "Ne supposez pas un dépôt électronique automatique. Le processus examiné prépare et permet de vérifier les brouillons compatibles. L’édition du formulaire, l’admissibilité, les justificatifs, les frais, les signatures, les échéances et le mode de dépôt nécessitent une vérification indépendante."
-      },
-      "ht": {
-        "title": "Èske platfòm nan soumèt fòm imigrasyon pou mwen?",
-        "body": "Pa sipoze gen depo elektwonik otomatik. Pwosesis nou revize a prepare bouyon ki sipòte yo epi pèmèt ou verifye yo. Ou dwe verifye apa edisyon fòm nan, kalifikasyon, prèv, frè, siyati, dat limit ak fason pou soumèt li."
-      },
-      "es": {
-        "title": "¿La plataforma presenta los formularios de inmigración por mí?",
-        "body": "No suponga que existe presentación electrónica automática. El proceso revisado prepara y permite revisar borradores compatibles. La edición del formulario, elegibilidad, pruebas, tasas, firmas, plazos y método de presentación requieren verificación independiente."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15",
-    "related": [
-      "NTK-0071",
-      "NTK-0072",
-      "NTK-0081",
-      "NTK-0083"
-    ]
-  },
-  {
-    "id": "NTK-0037",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Are the generated forms editable?",
-        "body": "Supported fillable forms can be reviewed and corrected in the workflow. Later PDF editability depends on the actual source and export. Scanned or flattened forms can have different limits; check the file before promising editability."
-      },
-      "fr": {
-        "title": "Les formulaires générés sont-ils modifiables ?",
-        "body": "Les formulaires remplissables compatibles peuvent être vérifiés et corrigés dans le processus. La possibilité de modifier le PDF ensuite dépend du fichier source et de l’export. Les formulaires scannés ou aplatis peuvent avoir d’autres limites. Vérifiez le fichier avant de promettre qu’il est modifiable."
-      },
-      "ht": {
-        "title": "Èske mwen ka modifye fòm ki jenere yo?",
-        "body": "Ou ka revize ak korije fòm ranplisab ki sipòte yo nan pwosesis la. Posiblite pou modifye PDF la apre depann de sous la ak ekspòtasyon an. Fòm eskane oswa aplati ka gen lòt limit. Verifye fichye a anvan ou pwomèt li modifyab."
-      },
-      "es": {
-        "title": "¿Se pueden editar los formularios generados?",
-        "body": "Los formularios rellenables compatibles pueden revisarse y corregirse dentro del proceso. La edición posterior del PDF depende del archivo original y de la exportación. Los formularios escaneados o aplanados pueden tener otras limitaciones. Compruebe el archivo antes de prometer que será editable."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0038",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Will a spouse and three children all use the same forms?",
-        "body": "The software can organize separate people and their form mappings. The correct legal filing path and forms depend on the facts and must be determined by a qualified professional, not by the assistant."
-      },
-      "fr": {
-        "title": "Un conjoint et trois enfants utilisent-ils tous les mêmes formulaires ?",
-        "body": "Le logiciel peut organiser des personnes distinctes et leurs associations de formulaires. La procédure juridique et les formulaires appropriés dépendent des faits et doivent être déterminés par un professionnel qualifié, pas par l’assistant."
-      },
-      "ht": {
-        "title": "Èske yon mari oswa madanm ak twa timoun itilize menm fòm yo?",
-        "body": "Lojisyèl la ka òganize chak moun apa ak fòm ki asosye avè l. Bon pwosedi legal la ak fòm ki nesesè yo depann de enfòmasyon dosye a. Se yon pwofesyonèl kalifye ki dwe detèmine sa, pa asistan an."
-      },
-      "es": {
-        "title": "¿Un cónyuge y tres hijos usan todos los mismos formularios?",
-        "body": "El software puede organizar personas separadas y sus asociaciones con formularios. La vía jurídica y los formularios correctos dependen de los hechos y deben ser determinados por un profesional cualificado, no por el asistente."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0039",
-    "route": "Immigration forms",
-    "copy": {
-      "en": {
-        "title": "Can I rename or delete a document?",
-        "body": "Use the file's supported name/label or delete control. Some files, such as attachments used in queued messages, require canceling pending use first. Confirm exactly what will be affected; deletion is not automatically removal from every backup."
-      },
-      "fr": {
-        "title": "Puis-je renommer ou supprimer un document ?",
-        "body": "Utilisez le contrôle de nom, d’étiquette ou de suppression disponible pour ce fichier. Certains fichiers, notamment les pièces jointes de messages en attente, exigent d’abord l’annulation de leur utilisation prévue. Confirmez ce qui sera affecté. Une suppression ne retire pas automatiquement le fichier de toutes les sauvegardes."
-      },
-      "ht": {
-        "title": "Èske mwen ka chanje non oswa efase yon dokiman?",
-        "body": "Sèvi ak kontwòl non, etikèt oswa efase ki disponib pou fichye a. Pou kèk fichye, tankou pyès ki tache nan mesaj ki an atant, ou dwe anile itilizasyon ki prevwa a anvan. Verifye egzakteman sa ki pral afekte. Efase yon fichye pa retire l otomatikman nan tout sovgad."
-      },
-      "es": {
-        "title": "¿Puedo cambiar el nombre o eliminar un documento?",
-        "body": "Use el control de nombre, etiqueta o eliminación disponible para el archivo. Algunos archivos, como adjuntos de mensajes en cola, requieren cancelar primero su uso pendiente. Confirme exactamente qué se verá afectado. Eliminarlo no lo retira automáticamente de todas las copias de seguridad."
-      }
-    },
-    "aliases": "",
-    "category": "documents",
-    "source": "NovaTek help and platform guides",
-    "reviewed": "2026-10-15"
-  },
-  {
     "id": "NTK-0040",
     "route": "Payments",
     "copy": {
@@ -1935,19 +1773,19 @@ export const knowledge = [
     "copy": {
       "en": {
         "title": "Which businesses can use NovaTek?",
-        "body": "Industry packages organize tools for service companies, retail and grocery stores, restaurants, salons, construction trades, transportation, education, nonprofits, tax preparation, business startup and Non-Lawyer Immigration Services. Menus and available functions depend on the selected package, role and plan. Contact NovaTek to discuss your business."
+        "body": "Industry packages organize tools for service companies, retail and grocery stores, restaurants, salons, construction trades, transportation, education, nonprofits, tax preparation and business startup. Menus and available functions depend on the selected package, role and plan. Contact NovaTek to discuss your business."
       },
       "fr": {
         "title": "Quelles entreprises peuvent utiliser NovaTek ?",
-        "body": "Les secteurs comprennent services, commerce, alimentation, restaurants, salons, métiers du bâtiment, transport, éducation, associations, préparation fiscale, création d’entreprise et services d’immigration non juridiques. Les fonctions dépendent du secteur, du rôle et de la formule. Contactez NovaTek pour votre activité."
+        "body": "Les secteurs comprennent services, commerce, alimentation, restaurants, salons, métiers du bâtiment, transport, éducation, associations, préparation fiscale et création d’entreprise. Les fonctions dépendent du secteur, du rôle et de la formule. Contactez NovaTek pour votre activité."
       },
       "ht": {
         "title": "Ki biznis ki ka itilize NovaTek?",
-        "body": "Pakè sektè yo gen sèvis, magazen, makèt, restoran, salon, konstriksyon, transpò, edikasyon, òganizasyon san bi likratif, preparasyon taks, nouvo biznis ak sèvis imigrasyon ki pa sèvis avoka. Fonksyon yo depann de pakè, wòl ak plan. Kontakte NovaTek pou biznis ou."
+        "body": "Pakè sektè yo gen sèvis, magazen, makèt, restoran, salon, konstriksyon, transpò, edikasyon, òganizasyon san bi likratif, preparasyon taks ak nouvo biznis. Fonksyon yo depann de pakè, wòl ak plan. Kontakte NovaTek pou biznis ou."
       },
       "es": {
         "title": "¿Qué negocios pueden usar NovaTek?",
-        "body": "Hay paquetes para servicios, comercio, supermercados, restaurantes, salones, construcción, transporte, educación, organizaciones sin fines de lucro, preparación fiscal, creación de empresas y servicios de inmigración no jurídicos. Las funciones dependen del paquete, rol y plan. Contacte a NovaTek para su negocio."
+        "body": "Hay paquetes para servicios, comercio, supermercados, restaurantes, salones, construcción, transporte, educación, organizaciones sin fines de lucro, preparación fiscal y creación de empresas. Las funciones dependen del paquete, rol y plan. Contacte a NovaTek para su negocio."
       }
     },
     "aliases": "industry industries businesses packages sectors sektè secteurs paquetes sectores",
@@ -2746,219 +2584,6 @@ export const knowledge = [
     ]
   },
   {
-    "id": "NTK-0071",
-    "type": "workflow",
-    "aliases": "immigration forms | family | spouse | children | sponsor | grouped forms | immigration forms family sponsor spouse children I485 I130 I765 I864 I131 non lawyer",
-    "copy": {
-      "en": {
-        "title": "Prepare grouped immigration form drafts",
-        "body": "An authorized administrative case; form choices and legal strategy determined outside the assistant where professional judgment is required. Use the controls available to your role and account; this guide does not perform the task.",
-        "steps": [
-          "Open Non-Lawyer Immigration Services and create or select the case.",
-          "Add each applicant, petitioner, spouse, child or sponsor as a separate named person with a reviewed role.",
-          "Type or use supported upload, scan or photo intake, then review extracted information.",
-          "Upload evidence, assign a primary owner and link additional relevant people.",
-          "Choose supported form drafts and confirm each edition and person mapping.",
-          "Map reviewed fields; resolve missing or conflicting information separately for each person.",
-          "Review the generated drafts and supported editable fields.",
-          "Check evidence, signatures, fees, deadlines and submission route with an appropriately qualified professional where required.",
-          "Export or save through the supported workflow and track the administrative next steps."
-        ],
-        "check": "Reviewed drafts and associations are saved. No eligibility decision, government acceptance or automatic e-filing is implied."
-      },
-      "fr": {
-        "title": "Préparer des brouillons de formulaires d’immigration groupés",
-        "body": "Le dossier administratif doit être autorisé. Lorsqu’un jugement professionnel est nécessaire, le choix des formulaires et la stratégie juridique doivent être établis en dehors de l’assistant. Respectez les permissions de votre compte. Ce guide n’effectue pas la tâche.",
-        "steps": [
-          "Ouvrez Services d’immigration non juridiques et créez ou sélectionnez le dossier.",
-          "Ajoutez chaque demandeur, pétitionnaire, conjoint, enfant ou garant comme une personne distincte, avec un nom et un rôle vérifiés.",
-          "Saisissez les données ou utilisez l’importation, le scan ou la capture photo compatible, puis vérifiez les informations extraites.",
-          "Téléversez les justificatifs, attribuez un titulaire principal et liez les autres personnes concernées.",
-          "Choisissez les brouillons de formulaires compatibles et confirmez chaque édition ainsi que la personne associée.",
-          "Associez les champs vérifiés. Résolvez séparément pour chaque personne les informations manquantes ou contradictoires.",
-          "Vérifiez les brouillons générés et les champs modifiables disponibles.",
-          "Vérifiez justificatifs, signatures, frais, échéances et mode de dépôt avec un professionnel dûment qualifié lorsque nécessaire.",
-          "Exportez ou enregistrez avec le processus disponible, puis suivez les prochaines étapes administratives."
-        ],
-        "check": "Les brouillons et associations vérifiés sont enregistrés. Cela n’implique aucune décision d’admissibilité, acceptation officielle ou transmission électronique automatique."
-      },
-      "ht": {
-        "title": "Prepare bouyon fòm imigrasyon an gwoup",
-        "body": "Dosye administratif la dwe otorize. Lè sa mande jijman pwofesyonèl, chwa fòm ak estrateji legal dwe fèt andeyò asistan an. Respekte pèmisyon kont ou. Gid sa a pa fè travay la.",
-        "steps": [
-          "Ouvri Sèvis imigrasyon ki pa sèvis avoka epi kreye oswa chwazi dosye a.",
-          "Ajoute chak aplikan, petisyonè, mari oswa madanm, timoun oswa garanti kòm yon moun apa, ak non ak wòl ki verifye.",
-          "Tape done yo oswa itilize telechajman, eskanè oswa foto ki sipòte, epi verifye enfòmasyon ki ekstrè yo.",
-          "Mete prèv yo, chwazi moun prensipal dokiman an pou li a epi lye lòt moun ki konsène yo.",
-          "Chwazi bouyon fòm ki sipòte yo epi konfime chak edisyon ak moun ki asosye avè l.",
-          "Asosye chan ki verifye yo. Rezoud enfòmasyon ki manke oswa ki pa dakò pou chak moun apa.",
-          "Revize bouyon ki jenere yo ak chan modifyab ki disponib yo.",
-          "Verifye prèv, siyati, frè, dat limit ak fason pou soumèt avèk yon pwofesyonèl kalifye lè sa nesesè.",
-          "Ekspòte oswa sove nan pwosesis ki disponib la epi swiv pwochen etap administratif yo."
-        ],
-        "check": "Bouyon ak lyen ki verifye yo sove. Sa pa vle di gen desizyon sou kalifikasyon, akseptasyon gouvènman oswa depo elektwonik otomatik."
-      },
-      "es": {
-        "title": "Preparar borradores agrupados de formularios de inmigración",
-        "body": "El expediente administrativo debe estar autorizado. Cuando haga falta criterio profesional, la elección de formularios y la estrategia jurídica deben determinarse fuera del asistente. Respete los permisos de su cuenta. Esta guía no realiza la tarea.",
-        "steps": [
-          "Abra Servicios de inmigración no prestados por abogados y cree o seleccione el expediente.",
-          "Añada cada solicitante, peticionario, cónyuge, hijo o patrocinador como persona independiente, con nombre y función revisados.",
-          "Escriba los datos o use la carga, escaneo o captura fotográfica compatible y revise la información extraída.",
-          "Cargue las pruebas, asigne un titular principal y vincule a otras personas pertinentes.",
-          "Elija borradores de formularios compatibles y confirme cada edición y persona asociada.",
-          "Asocie los campos revisados y resuelva la información faltante o contradictoria por separado para cada persona.",
-          "Revise los borradores generados y los campos editables disponibles.",
-          "Compruebe pruebas, firmas, tasas, plazos y vía de presentación con un profesional debidamente cualificado cuando sea necesario.",
-          "Exporte o guarde mediante el proceso disponible y siga los próximos pasos administrativos."
-        ],
-        "check": "Los borradores y asociaciones revisados están guardados. Esto no implica una decisión de elegibilidad, aceptación gubernamental ni presentación electrónica automática."
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15",
-    "related": [
-      "NTK-0072",
-      "NTK-0081",
-      "NTK-0083",
-      "NTK-0036"
-    ]
-  },
-  {
-    "id": "NTK-0072",
-    "type": "workflow",
-    "aliases": "document owner | multiple people | evidence | link document | rename file",
-    "copy": {
-      "en": {
-        "title": "Associate an uploaded document with its people and forms",
-        "body": "Correct case, named people and permission to handle the document. Use the controls available to your role and account; this guide does not perform the task.",
-        "steps": [
-          "Use the approved case upload or capture workflow.",
-          "Give the document a recognizable name and supported type.",
-          "Choose its primary owner.",
-          "Select any additional people whose information it supports.",
-          "Link relevant forms belonging to that case.",
-          "Review extracted facts person by person before applying them to fields.",
-          "Save and reopen the associations to confirm them."
-        ],
-        "check": "The file has a clear owner and correct evidence links. Linking is not automatic copying of every fact to every person."
-      },
-      "fr": {
-        "title": "Associer un document à ses personnes et formulaires",
-        "body": "Vérifiez le dossier, les personnes nommées et la permission de traiter le document. Utilisez les contrôles autorisés pour votre compte. Ce guide n’effectue pas la tâche.",
-        "steps": [
-          "Utilisez le processus approuvé de téléversement ou de capture du dossier.",
-          "Donnez au document un nom reconnaissable et un type compatible.",
-          "Choisissez son titulaire principal.",
-          "Sélectionnez les autres personnes dont il justifie les informations.",
-          "Liez les formulaires pertinents appartenant à ce dossier.",
-          "Vérifiez les faits extraits personne par personne avant de les appliquer aux champs.",
-          "Enregistrez et rouvrez les associations pour les confirmer."
-        ],
-        "check": "Le fichier a un titulaire clair et des liens corrects avec les justificatifs. L’association ne copie pas automatiquement tous les faits à chaque personne."
-      },
-      "ht": {
-        "title": "Asosye yon dokiman ak moun ak fòm li yo",
-        "body": "Verifye dosye a, non moun yo ak pèmisyon pou trete dokiman an. Sèvi ak kontwòl ki otorize pou kont ou. Gid sa a pa fè travay la.",
-        "steps": [
-          "Sèvi ak pwosesis apwouve pou mete oswa kaptire dokiman nan dosye a.",
-          "Bay dokiman an yon non fasil pou rekonèt ak yon kalite ki sipòte.",
-          "Chwazi moun prensipal dokiman an pou li a.",
-          "Chwazi lòt moun dokiman an sipòte enfòmasyon yo.",
-          "Lye fòm ki konsène yo nan menm dosye a.",
-          "Verifye enfòmasyon ki ekstrè yo pou chak moun apa anvan ou mete yo nan chan yo.",
-          "Sove epi ouvri lyen yo ankò pou konfime yo."
-        ],
-        "check": "Fichye a gen yon moun prensipal klè ak bon lyen prèv. Lye li pa kopye tout enfòmasyon yo otomatikman pou chak moun."
-      },
-      "es": {
-        "title": "Asociar un documento con sus personas y formularios",
-        "body": "Compruebe expediente, personas identificadas y permiso para tratar el documento. Use los controles autorizados para su cuenta. Esta guía no realiza la tarea.",
-        "steps": [
-          "Use el proceso aprobado de carga o captura del expediente.",
-          "Asigne al documento un nombre reconocible y un tipo compatible.",
-          "Elija su titular principal.",
-          "Seleccione otras personas cuyos datos respalde.",
-          "Vincule los formularios pertinentes de ese mismo expediente.",
-          "Revise los datos extraídos persona por persona antes de aplicarlos a los campos.",
-          "Guarde y vuelva a abrir las asociaciones para confirmarlas."
-        ],
-        "check": "El archivo tiene un titular claro y vínculos de prueba correctos. Vincularlo no copia automáticamente todos los datos a cada persona."
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15",
-    "related": [
-      "NTK-0071",
-      "NTK-0081",
-      "NTK-0083",
-      "NTK-0036"
-    ]
-  },
-  {
-    "id": "NTK-0073",
-    "type": "workflow",
-    "aliases": "rename upload | remove file | wrong document | edit label",
-    "copy": {
-      "en": {
-        "title": "Correct or delete a document",
-        "body": "Exact file and business identified; role permits the requested change. Use the controls available to your role and account; this guide does not perform the task.",
-        "steps": [
-          "Find the file in its originating module.",
-          "For a label change, edit the supported name field and save.",
-          "For deletion, review affected records and whether pending messages depend on the attachment.",
-          "Cancel pending use first when the workflow requires it.",
-          "Delete only the authorized file and verify the recorded outcome."
-        ],
-        "check": "The requested label or file state is confirmed. Exported copies, backups and queued dependencies are separate."
-      },
-      "fr": {
-        "title": "Corriger ou supprimer un document",
-        "body": "Identifiez précisément le fichier et l’entreprise. Votre rôle doit permettre la modification demandée. Ce guide n’effectue pas la tâche.",
-        "steps": [
-          "Retrouvez le fichier dans son module d’origine.",
-          "Pour changer son étiquette, modifiez le champ de nom disponible et enregistrez.",
-          "Avant une suppression, vérifiez les dossiers affectés et si des messages en attente utilisent la pièce jointe.",
-          "Annulez d’abord l’utilisation en attente lorsque le processus l’exige.",
-          "Supprimez uniquement le fichier autorisé et vérifiez le résultat enregistré."
-        ],
-        "check": "Le nom ou l’état demandé du fichier est confirmé. Les copies exportées, sauvegardes et dépendances en attente sont distinctes."
-      },
-      "ht": {
-        "title": "Korije oswa efase yon dokiman",
-        "body": "Idantifye egzakteman fichye a ak biznis la. Wòl ou dwe pèmèt chanjman ou mande a. Gid sa a pa fè travay la.",
-        "steps": [
-          "Jwenn fichye a nan modil kote li soti a.",
-          "Pou chanje etikèt li, modifye chan non ki disponib la epi sove.",
-          "Anvan ou efase, verifye dosye ki afekte yo ak si mesaj an atant itilize pyès la.",
-          "Anile itilizasyon an atant la anvan si pwosesis la mande sa.",
-          "Efase sèlman fichye ki otorize a epi verifye rezilta ki anrejistre a."
-        ],
-        "check": "Non oswa estati fichye ou mande a konfime. Kopi ekspòte, sovgad ak itilizasyon an atant yo se bagay separe."
-      },
-      "es": {
-        "title": "Corregir o eliminar un documento",
-        "body": "Identifique el archivo exacto y la empresa. Su rol debe permitir el cambio solicitado. Esta guía no realiza la tarea.",
-        "steps": [
-          "Encuentre el archivo en su módulo de origen.",
-          "Para cambiar su etiqueta, edite el campo de nombre disponible y guarde.",
-          "Antes de eliminarlo, revise los registros afectados y si hay mensajes pendientes que utilicen el adjunto.",
-          "Cancele primero el uso pendiente cuando el proceso lo requiera.",
-          "Elimine únicamente el archivo autorizado y verifique el resultado registrado."
-        ],
-        "check": "El nombre o estado solicitado del archivo está confirmado. Las copias exportadas, copias de seguridad y dependencias en cola son independientes."
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15"
-  },
-  {
     "id": "NTK-0074",
     "type": "workflow",
     "aliases": "who owes me | business guardian | take action | AI question",
@@ -3358,190 +2983,6 @@ export const knowledge = [
     "route": "Today",
     "source": "NovaTek reviewed workflow reference",
     "category": "account",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0081",
-    "type": "troubleshooting",
-    "aliases": "",
-    "copy": {
-      "en": {
-        "title": "All document owners say New person",
-        "body": "Check these possible causes: Placeholder names have not been replaced or person records need review.",
-        "steps": [
-          "Open the case people list, confirm each real person and role, save recognizable names, then return to owner selection.",
-          "Important: Do not choose a repeated placeholder at random."
-        ]
-      },
-      "fr": {
-        "title": "Tous les titulaires de documents affichent « Nouvelle personne »",
-        "body": "Causes possibles : noms provisoires non remplacés ou fiches de personnes à vérifier.",
-        "steps": [
-          "Ouvrez la liste des personnes du dossier, confirmez chaque personne réelle et son rôle, enregistrez des noms reconnaissables, puis revenez à la sélection du titulaire.",
-          "Ne choisissez pas au hasard parmi des noms provisoires identiques."
-        ]
-      },
-      "ht": {
-        "title": "Tout moun dokiman yo pou yo parèt kòm Nouvo moun",
-        "body": "Kòz posib : non pwovizwa yo poko ranplase oswa dosye moun yo bezwen verifikasyon.",
-        "steps": [
-          "Ouvri lis moun nan dosye a, konfime chak vrè moun ak wòl li, sove non ou ka rekonèt epi retounen chwazi moun dokiman an pou li a.",
-          "Pa chwazi o aza pami non pwovizwa ki menm yo."
-        ]
-      },
-      "es": {
-        "title": "Todos los titulares de documentos aparecen como «Nueva persona»",
-        "body": "Posibles causas: nombres provisionales sin sustituir o registros personales pendientes de revisión.",
-        "steps": [
-          "Abra la lista de personas del expediente, confirme cada persona real y su función, guarde nombres reconocibles y vuelva a seleccionar el titular.",
-          "No elija al azar entre nombres provisionales repetidos."
-        ]
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15",
-    "related": [
-      "NTK-0071",
-      "NTK-0072",
-      "NTK-0083",
-      "NTK-0036"
-    ]
-  },
-  {
-    "id": "NTK-0082",
-    "type": "troubleshooting",
-    "aliases": "",
-    "copy": {
-      "en": {
-        "title": "A document will not upload",
-        "body": "Check these possible causes: File type, size, case count, connection, storage or permission.",
-        "steps": [
-          "Check the file picker for the current allowed type and size. Case uploads and message attachments have different limits. Preserve the original file and use the approved upload screen.",
-          "Important: Do not rename an extension to evade validation or use an unapproved public upload."
-        ]
-      },
-      "fr": {
-        "title": "Un document ne se téléverse pas",
-        "body": "Causes possibles : type ou taille du fichier, nombre de fichiers du dossier, connexion, stockage ou permission.",
-        "steps": [
-          "Vérifiez les types et tailles actuellement autorisés dans le sélecteur de fichiers. Les documents de dossier et les pièces jointes de messages ont des limites différentes. Conservez le fichier original et utilisez l’écran de téléversement approuvé.",
-          "Ne changez pas l’extension pour contourner la validation et n’utilisez pas un site public de transfert non approuvé."
-        ]
-      },
-      "ht": {
-        "title": "Yon dokiman pa vle monte sou platfòm nan",
-        "body": "Kòz posib : kalite oswa gwosè fichye, kantite fichye nan dosye a, koneksyon, depo oswa pèmisyon.",
-        "steps": [
-          "Verifye kalite ak gwosè ki pèmèt kounye a nan selektè fichye a. Dokiman dosye ak pyès tache mesaj yo gen limit diferan. Kenbe fichye orijinal la epi sèvi ak ekran apwouve pou mete li a.",
-          "Pa chanje ekstansyon an pou kontoune verifikasyon epi pa itilize yon sit piblik ki pa apwouve pou mete dokiman an."
-        ]
-      },
-      "es": {
-        "title": "Un documento no se carga",
-        "body": "Posibles causas: tipo o tamaño del archivo, cantidad de archivos del expediente, conexión, almacenamiento o permisos.",
-        "steps": [
-          "Revise los tipos y tamaños permitidos actualmente en el selector de archivos. Los documentos de expediente y los adjuntos de mensajes tienen límites distintos. Conserve el original y use la pantalla de carga aprobada.",
-          "No cambie la extensión para evitar la validación ni use un sitio público de carga no aprobado."
-        ]
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15"
-  },
-  {
-    "id": "NTK-0083",
-    "type": "troubleshooting",
-    "aliases": "",
-    "copy": {
-      "en": {
-        "title": "A form has the wrong person or wrong values",
-        "body": "Check these possible causes: Incorrect person mapping, conflicting fields or extraction error.",
-        "steps": [
-          "Check the case, primary owner, linked people and the field mapping. Review source facts and correct the specific person before regenerating the draft.",
-          "Important: Do not apply all extracted fields to every family member."
-        ]
-      },
-      "fr": {
-        "title": "Un formulaire contient la mauvaise personne ou des valeurs incorrectes",
-        "body": "Causes possibles : mauvaise association de personne, champs contradictoires ou erreur d’extraction.",
-        "steps": [
-          "Vérifiez le dossier, le titulaire principal, les personnes liées et l’association des champs. Vérifiez les faits sources et corrigez la personne concernée avant de régénérer le brouillon.",
-          "N’appliquez pas tous les champs extraits à chaque membre de la famille."
-        ]
-      },
-      "ht": {
-        "title": "Yon fòm gen move moun oswa move valè",
-        "body": "Kòz posib : move lyen moun, chan ki pa dakò oswa erè ekstraksyon.",
-        "steps": [
-          "Verifye dosye a, moun prensipal dokiman an pou li a, moun ki lye yo ak asosiyasyon chan yo. Revize done sous yo epi korije moun ki konsène a anvan ou jenere bouyon an ankò.",
-          "Pa aplike tout chan ki ekstrè yo pou chak manm fanmi an."
-        ]
-      },
-      "es": {
-        "title": "Un formulario tiene la persona o los valores equivocados",
-        "body": "Posibles causas: asociación incorrecta de persona, campos contradictorios o error de extracción.",
-        "steps": [
-          "Revise expediente, titular principal, personas vinculadas y asignación de campos. Compruebe los datos originales y corrija a la persona específica antes de regenerar el borrador.",
-          "No aplique todos los campos extraídos a cada miembro de la familia."
-        ]
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
-    "reviewed": "2026-10-15",
-    "related": [
-      "NTK-0071",
-      "NTK-0072",
-      "NTK-0081",
-      "NTK-0036"
-    ]
-  },
-  {
-    "id": "NTK-0084",
-    "type": "troubleshooting",
-    "aliases": "",
-    "copy": {
-      "en": {
-        "title": "A downloaded form is not editable",
-        "body": "Check these possible causes: Scanned or flattened PDF, unsupported fields or export method.",
-        "steps": [
-          "Check the actual source and exported file. Use supported field editing in the workspace or correct the source draft and export again.",
-          "Important: Do not promise every PDF will be editable."
-        ]
-      },
-      "fr": {
-        "title": "Un formulaire téléchargé n’est pas modifiable",
-        "body": "Causes possibles : PDF scanné ou aplati, champs non compatibles ou méthode d’export.",
-        "steps": [
-          "Vérifiez le fichier source réel et le fichier exporté. Utilisez l’édition de champs disponible dans l’espace de travail, ou corrigez le brouillon source et exportez-le à nouveau.",
-          "Ne promettez pas que tous les PDF sont modifiables."
-        ]
-      },
-      "ht": {
-        "title": "Mwen pa ka modifye yon fòm mwen telechaje",
-        "body": "Kòz posib : PDF eskane oswa aplati, chan ki pa sipòte oswa metòd ekspòtasyon.",
-        "steps": [
-          "Verifye vrè fichye sous la ak fichye ekspòte a. Sèvi ak koreksyon chan ki disponib nan espas travay la, oswa korije bouyon sous la epi ekspòte ankò.",
-          "Pa pwomèt tout PDF ap modifyab."
-        ]
-      },
-      "es": {
-        "title": "Un formulario descargado no es editable",
-        "body": "Posibles causas: PDF escaneado o aplanado, campos incompatibles o método de exportación.",
-        "steps": [
-          "Compruebe el archivo original y el exportado. Use la edición de campos compatible en el espacio de trabajo o corrija el borrador original y vuelva a exportar.",
-          "No prometa que todos los PDF serán editables."
-        ]
-      }
-    },
-    "route": "Immigration forms",
-    "source": "NovaTek reviewed workflow reference",
-    "category": "documents",
     "reviewed": "2026-10-15"
   },
   {
@@ -4104,7 +3545,7 @@ export const knowledge = [
         "body": "Check these possible causes: Professional decision or unsupported guarantee outside the platform role.",
         "steps": [
           "Explain administrative software steps and refer the professional judgment to an appropriately qualified professional.",
-          "Important: Do not decide immigration eligibility, guarantee approval or claim Johnny is a lawyer."
+          "Important: Do not decide legal eligibility, guarantee approval or claim Johnny is a lawyer."
         ]
       },
       "fr": {
@@ -4112,7 +3553,7 @@ export const knowledge = [
         "body": "Cause possible : décision professionnelle ou garantie non étayée hors du rôle de la plateforme.",
         "steps": [
           "Expliquez les étapes administratives du logiciel et adressez les questions de jugement professionnel à une personne dûment qualifiée.",
-          "Ne décidez pas de l’admissibilité à l’immigration, ne garantissez pas d’approbation et ne prétendez pas que Johnny est avocat."
+          "Ne décidez pas d’une admissibilité juridique, ne garantissez pas d’approbation et ne prétendez pas que Johnny est avocat."
         ]
       },
       "ht": {
@@ -4120,7 +3561,7 @@ export const knowledge = [
         "body": "Kòz posib : desizyon pwofesyonèl oswa garanti san baz ki depase wòl platfòm nan.",
         "steps": [
           "Esplike etap administratif lojisyèl la epi voye kesyon ki mande jijman pwofesyonèl bay yon moun ki kalifye.",
-          "Pa deside kalifikasyon imigrasyon, pa garanti apwobasyon epi pa di Johnny se avoka."
+          "Pa deside kalifikasyon legal, pa garanti apwobasyon epi pa di Johnny se avoka."
         ]
       },
       "es": {
@@ -4128,7 +3569,7 @@ export const knowledge = [
         "body": "Posible causa: decisión profesional o garantía sin fundamento fuera de la función de la plataforma.",
         "steps": [
           "Explique los pasos administrativos del software y remita el criterio profesional a una persona debidamente cualificada.",
-          "No decida elegibilidad migratoria, no garantice aprobaciones ni afirme que Johnny es abogado."
+          "No decida elegibilidad jurídica, no garantice aprobaciones ni afirme que Johnny es abogado."
         ]
       }
     },

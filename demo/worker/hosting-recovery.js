@@ -2,7 +2,7 @@ import {recordEncryptedExport} from './operations-monitor.js';
 // Platform-owner export. It is deliberately separate from tenant snapshots.
 import {authenticatedUser,accountEntitlement} from './auth.js';
 import {schedulerStatus} from './background-jobs.js';
-import {unseal,vaultReady} from './private-cases.js';
+import {unseal,vaultReady} from './vault.js';
 import {capturePortableRecovery} from './portable-recovery.js';
 const json=(v,status=200)=>new Response(JSON.stringify(v),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 export const recoveryExclusions=['novatek_recovery','novatek_host_backups'];

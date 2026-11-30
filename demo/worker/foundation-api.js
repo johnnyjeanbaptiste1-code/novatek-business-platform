@@ -5,7 +5,7 @@ import {billingConnectionReady} from './billing-environment.js';
 import {ownerEmailEnabled} from './message-delivery.js';
 import {financialWorkspace} from '../dist/reconciliation-sources.js';
 import {vendorCash} from '../dist/cash-planning-model.js';
-import {vaultReady} from './private-cases.js';
+import {vaultReady} from './vault.js';
 import {schedulerStatus} from './background-jobs.js';
 import {authenticatedUser} from './auth.js';
 import {empty,apply,ledger,summary} from '../dist/reconciliation-model.js';

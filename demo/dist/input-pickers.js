@@ -3,7 +3,6 @@ const activityTypes=['Call','Email','Meeting','SMS','WhatsApp','Site visit','Doc
 const activityOutcomes=['Completed','Awaiting response','Follow-up needed','No answer','Rescheduled','Cancelled'];
 const commonSubjects=['Initial consultation','Client follow-up','Document request','Quote review','Invoice follow-up','Service delivery update','Appointment confirmation'];
 const industrySubjects={
- 'Immigration services':['Client intake','Missing document follow-up','Client-provided notice review','Translation coordination','Application preparation update','Appointment document preparation'],
  'Tax preparation':['Tax document collection','Missing tax records follow-up','Preparation appointment','Client review appointment','Bookkeeping follow-up'],
  'Health & life insurance':['General sales inquiry','Agent appointment','General product information','Customer service follow-up'],
  'Business startup services':['Business intake','Formation document coordination','Business plan review','Startup checklist follow-up'],

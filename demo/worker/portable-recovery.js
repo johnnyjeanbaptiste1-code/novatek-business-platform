@@ -1,5 +1,5 @@
 import {captureRecoveryBundle,recoveryHash} from './hosting-recovery.js';
-import {seal,unseal,to64,from64} from './private-cases.js';
+import {seal,unseal,to64,from64} from './vault.js';
 export const portableContext='novatek-portable-recovery-v1';
 export async function portablePublicKey(pem){
  if(typeof pem!=='string'||pem.length>2048||!/^-----BEGIN PUBLIC KEY-----\s+[A-Za-z0-9+/=\s]+-----END PUBLIC KEY-----\s*$/.test(pem))throw Error('Use a recovery public key, never a private key.');

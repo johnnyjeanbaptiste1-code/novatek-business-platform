@@ -11,18 +11,6 @@ export const categories={
     "Records & preparation support",
     "Bookkeeping & reporting support"
   ],
-  "Immigration services": [
-    "Immigration forms",
-    "Family & permanent residency",
-    "Employment & travel",
-    "Humanitarian & special status",
-    "Citizenship & naturalization",
-    "Records & case support",
-    "State Department visa forms",
-    "Additional services",
-    "Administrative document support",
-    "Coordination & follow-up"
-  ],
   "Health & life insurance": [
     "Products & services",
     "Agency sales administration"
@@ -162,13 +150,6 @@ export const presets={
     "Products & services",
     "Scan product",
     "Orders",
-    "Post-sales"
-  ],
-  "Immigration services": [
-    "Cases",
-    "Document checklist",
-    "Appointments",
-    "Products & services",
     "Post-sales"
   ],
   "Tax preparation": [
