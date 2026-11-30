@@ -22,11 +22,10 @@
       "migrations_dir": "drizzle"
     }
   ],
-  // Case file storage. Turn on once R2 is enabled on the Cloudflare account
-  // and the bucket "novatek-case-files-staging" exists.
-  // "r2_buckets": [
-  //   { "binding": "CASE_FILES", "bucket_name": "novatek-case-files-staging" }
-  // ],
+  // Encrypted customer files (portal uploads, communication assets).
+  "r2_buckets": [
+    { "binding": "CASE_FILES", "bucket_name": "novatek-case-files-staging" }
+  ],
   "vars": {
     "AUTH_MODE": "supabase",
     "STRIPE_MODE": "sandbox",
