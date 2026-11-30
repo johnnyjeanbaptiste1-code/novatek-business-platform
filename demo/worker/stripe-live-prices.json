@@ -69,16 +69,5 @@
       "interval": "year"
     }
   ],
-  "privatePrices": [
-    {
-      "id": "price_1UMX0tAqiQW0Wv7zL7LkHlV2",
-      "product": "prod_VLPi1vD8DLGDTe",
-      "lookupKey": "novatek_business_year_best_immigration_private_v1",
-      "amount": 500,
-      "currency": "usd",
-      "interval": "year",
-      "allowedUserId": "e147d871-5e67-491a-b0db-77d407fd311b",
-      "label": "Best Immigration Services Inc. — private annual Business plan"
-    }
-  ]
+  "privatePrices": []
 }
