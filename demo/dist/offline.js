@@ -1,4 +1,4 @@
-const offlineShellVersion='novatek-shell-v164-maintenance';let offlinePreparing=false,installPrompt=null;
+const offlineShellVersion='novatek-shell-v165-maintenance';let offlinePreparing=false,installPrompt=null;
 
 function isOffline(){return state.offline||!navigator.onLine}
 

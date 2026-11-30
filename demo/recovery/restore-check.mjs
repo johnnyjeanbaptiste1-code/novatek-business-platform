@@ -1,6 +1,6 @@
 // Offline recovery into a new directory only. No live endpoint or credentials are contacted.
 import {fileURLToPath} from 'node:url';import fs from 'node:fs';import path from 'node:path';import{DatabaseSync}from'node:sqlite';
-import{recoveryHash}from'../worker/hosting-recovery.js';import{unseal}from'../worker/private-cases.js';
+import{recoveryHash}from'../worker/hosting-recovery.js';import{unseal}from'../worker/vault.js';
 export async function restoreBundle(bundle,destination,key){
  if(bundle?.archive?.format!=='novatek-recovery-bundle-v1'||await recoveryHash(bundle.archive)!==bundle.digest)throw Error('Backup integrity check failed');
  const dbBackup=bundle.archive.database;if(dbBackup?.archive?.format!=='novatek-host-database-v1'||await recoveryHash(dbBackup.archive)!==dbBackup.digest)throw Error('Database integrity check failed');

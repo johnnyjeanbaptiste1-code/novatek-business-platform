@@ -120,5 +120,5 @@ Haiti coverage check: Rue Capois returned Port-au-Prince suggestions. Coverage v
 Expanded country filters include Canada, all seven Central American and twelve sovereign South American countries. Browser checks returned Ottawa (Canada) and Avenida Central (Costa Rica) suggestions. Business billing selection populated street, city, region, postal code and country; test edits discarded without saving.
 
 
-## Best Immigration consumer disclosure — September 24, 2026
-User-supplied wording is preserved exactly in English. Applies only when workspace name or legal company name normalizes to Best Immigration Services, Inc. Quotes/invoice print views, payment receipt views, message signatures (Email, WhatsApp, SMS), reports/CSV and editable client onboarding drafts use the common disclosure. Saving/sending through the composer restores the disclosure; repeat application does not duplicate it. Prepared agreement snapshots are not silently rewritten. No historical delivered message is changed. Four disclosure checks plus the regression suite passed (102 total). Build succeeded. Changes are local pending completion of the broader onboarding revision; not yet deployed to the hosted demo or production. This is implementation evidence, not independent confirmation of legal review.
+## Best Immigration consumer disclosure — removed November 30, 2026
+The company-specific disclosure was removed together with the immigration category. The disclosure hooks in messages.js now return nothing.

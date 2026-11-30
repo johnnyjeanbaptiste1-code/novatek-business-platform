@@ -5,7 +5,7 @@ import {demoIndexingResponse} from '../worker/demo-indexing.js';
 const shell=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
 const canonical='<link rel="canonical" href="https://demo.novatekbusinesssolutions.com/">';
 const robots='<meta name="robots" content="noindex, follow">';
-for(const [query,noindex] of [['',false],['?utm_source=test',false],['?preview=CRM',false],['?view=CRM',true],['?industry=immigration',true],['?demo=1',true],['?view=',true],['?view=CRM&demo=1&industry=immigration',true],['?utm_source=test&demo=1',true]]){
+for(const [query,noindex] of [['',false],['?utm_source=test',false],['?preview=CRM',false],['?view=CRM',true],['?industry=tax',true],['?demo=1',true],['?view=',true],['?view=CRM&demo=1&industry=tax',true],['?utm_source=test&demo=1',true]]){
  test('server HTML indexing for '+(query||'plain root'),async()=>{
   const response=await demoIndexingResponse(new Response(shell,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-cache'}}),new Request('https://demo.novatekbusinesssolutions.com/'+query));
   const html=await response.text(),head=html.split('</head>')[0];

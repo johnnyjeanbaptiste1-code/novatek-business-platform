@@ -91,66 +91,6 @@ Tax planning|Estimated tax and planning consultation
 Notice response|Tax notice document preparation
 Prior-year return|Prior-year return preparation
 Tax document review|Review client-provided tax statements`);
-const uscisDirectory='https://www.uscis.gov/forms/all-forms';
-libraryGroup('Immigration services','Family & permanent residency',`I-90|Application to Replace Permanent Resident Card (Green Card)
-I-130|Petition for Alien Relative
-I-130A|Supplemental Information for Spouse Beneficiary
-I-129F|Petition for Alien Fiancé(e)
-I-485|Application to Register Permanent Residence or Adjust Status
-I-751|Petition to Remove Conditions on Residence
-I-864|Affidavit of Support Under Section 213A of the INA
-I-864A|Contract Between Sponsor and Household Member
-I-864EZ|Affidavit of Support Under Section 213A of the INA
-I-693|Report of Immigration Medical Examination and Vaccination Record
-I-824|Application for Action on an Approved Application or Petition`,uscisDirectory);
-libraryGroup('Immigration services','Employment & travel',`I-9|Employment Eligibility Verification
-I-129|Petition for a Nonimmigrant Worker
-I-140|Immigrant Petition for Alien Workers
-I-765|Application for Employment Authorization
-I-907|Request for Premium Processing Service
-I-131|Application for Travel Documents, Parole Documents, and Arrival/Departure Records
-I-131A|Application for Carrier Documentation
-I-539|Application to Extend/Change Nonimmigrant Status
-I-539A|Supplemental Information for Application to Extend/Change Nonimmigrant Status
-I-102|Application for Replacement/Initial Nonimmigrant Arrival-Departure Document`,uscisDirectory);
-libraryGroup('Immigration services','Humanitarian & special status',`I-589|Application for Asylum and for Withholding of Removal
-I-821|Application for Temporary Protected Status
-I-821D|Consideration of Deferred Action for Childhood Arrivals
-I-918|Petition for U Nonimmigrant Status
-I-914|Application for T Nonimmigrant Status
-I-881|Application for Suspension of Deportation or Special Rule Cancellation of Removal
-I-360|Petition for Amerasian, Widow(er), or Special Immigrant
-I-730|Refugee/Asylee Relative Petition
-I-912|Request for Fee Waiver
-I-601|Application for Waiver of Grounds of Inadmissibility
-I-601A|Application for Provisional Unlawful Presence Waiver
-I-212|Application for Permission to Reapply for Admission into the United States After Deportation or Removal`,uscisDirectory);
-libraryGroup('Immigration services','Citizenship & naturalization',`N-400|Application for Naturalization
-N-336|Request for a Hearing on a Decision in Naturalization Proceedings
-N-565|Application for Replacement Naturalization/Citizenship Document
-N-600|Application for Certificate of Citizenship
-N-600K|Application for Citizenship and Issuance of Certificate Under Section 322
-N-648|Medical Certification for Disability Exceptions
-N-470|Application to Preserve Residence for Naturalization Purposes`,uscisDirectory);
-libraryGroup('Immigration services','Records & case support',`AR-11|Alien's Change of Address Card
-G-28|Notice of Entry of Appearance as Attorney or Accredited Representative
-G-1145|E-Notification of Application/Petition Acceptance
-G-639|Freedom of Information/Privacy Act Request
-I-290B|Notice of Appeal or Motion`,uscisDirectory);
-libraryGroup('Immigration services','State Department visa forms',`DS-160|Online Nonimmigrant Visa Application
-DS-260|Immigrant Visa and Alien Registration Application
-DS-261|Choice of Address and Agent
-DS-117|Application to Determine Returning Resident Status
-DS-156E|Nonimmigrant Treaty Trader / Investor Application
-DS-158|Contact Information and Work History for Nonimmigrant Visa Applicant
-DS-1648|Online Application for A, G, and NATO Visas
-DS-3035|J-1 Visa Waiver Recommendation Application`, 'https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/forms.html');
-libraryGroup('Immigration services','Additional services',`Intake consultation|Client intake consultation
-Document organization|Supporting document organization
-Translation coordination|Document translation coordination
-Case tracking|Case status tracking and reminders
-Appointment preparation|Appointment document preparation
-Mailing service|Application package mailing service`);
 const otherIndustryMenus={
  'Health & life insurance':['General sales introduction','Public product information session','Business contact follow-up','Sales meeting coordination','General customer service','Agency business administration'],
  'Business startup services':['Business discovery consultation','Business plan development','LLC formation assistance','Corporation formation assistance','DBA registration assistance','EIN application assistance','Registered agent coordination','Operating agreement coordination','Business license research','Permit application assistance','Business bank account preparation','Bookkeeping setup','Payroll setup','Sales tax registration assistance','Startup budget preparation','Cash flow planning','Brand identity package','Website setup','Business email setup','Business credit readiness','Annual report assistance','Compliance calendar setup','Market research','Pitch deck preparation'],
@@ -489,36 +429,6 @@ const extendedCatalog={
       "Souvenir mug",
       "Local gift basket",
       "Travel accessory kit"
-    ]
-  },
-  "Immigration services": {
-    "Administrative document support": [
-      "Client-provided document checklist organization",
-      "Identity document copy organization",
-      "Civil record copy organization",
-      "Client-selected application packet assembly",
-      "Client-provided information transcription",
-      "Document scanning",
-      "Document indexing",
-      "Document pagination",
-      "Supporting exhibit labeling",
-      "Client document inventory",
-      "Duplicate packet preparation",
-      "Digital document organization"
-    ],
-    "Coordination & follow-up": [
-      "Translation provider referral",
-      "Translation delivery coordination",
-      "Interpreter appointment coordination",
-      "Notary appointment coordination",
-      "Attorney consultation scheduling",
-      "Accredited representative referral coordination",
-      "Client-directed appointment reminders",
-      "Delivery tracking",
-      "Mail receipt organization",
-      "Client-provided notice organization",
-      "Administrative case timeline tracking",
-      "Client records handover"
     ]
   },
   "Tax preparation": {
@@ -1095,7 +1005,6 @@ libraryGroup("Churches & faith organizations","Ministries","EXT-CATEGORY-MINISTR
 libraryGroup("Churches & faith organizations","Faith-based community organizations","EXT-CATEGORY-FAITH-BASED-COMMUNITY-ORGANIZATIONS-0|Outreach project planning\nEXT-CATEGORY-FAITH-BASED-COMMUNITY-ORGANIZATIONS-1|Resource distribution coordination");
 libraryGroup("Nonprofit & community organizations","Churches","EXT-CATEGORY-CHURCHES-0|Community event coordination\nEXT-CATEGORY-CHURCHES-1|Volunteer orientation\nEXT-CATEGORY-CHURCHES-2|Outreach project planning");
 libraryGroup("Other / custom","Custom business","EXT-CATEGORY-CUSTOM-BUSINESS-0|Initial consultation\nEXT-CATEGORY-CUSTOM-BUSINESS-1|Custom service\nEXT-CATEGORY-CUSTOM-BUSINESS-2|Project planning\nEXT-CATEGORY-CUSTOM-BUSINESS-3|Customer support");
-libraryGroup("Immigration services","Immigration forms","EXT-CATEGORY-IMMIGRATION-FORMS-0|Client-directed clerical intake\nEXT-CATEGORY-IMMIGRATION-FORMS-1|Client-provided information transcription");
 libraryGroup("Construction & trades","Independent construction worker","EXT-TRADE-CONSTRUCTION-0|Site visit & estimate\nEXT-TRADE-CONSTRUCTION-1|General construction labor\nEXT-TRADE-CONSTRUCTION-2|Drywall repair\nEXT-TRADE-CONSTRUCTION-3|Interior painting\nEXT-TRADE-CONSTRUCTION-4|Exterior painting\nEXT-TRADE-CONSTRUCTION-5|Flooring installation\nEXT-TRADE-CONSTRUCTION-6|Tile installation\nEXT-TRADE-CONSTRUCTION-7|Carpentry repair\nEXT-TRADE-CONSTRUCTION-8|Door installation\nEXT-TRADE-CONSTRUCTION-9|Fence repair\nEXT-TRADE-CONSTRUCTION-10|Cleanup & debris removal");
 libraryGroup("Agriculture & gardening","Lawn care & grass cutting","EXT-TRADE-LAWN-0|Lawn mowing\nEXT-TRADE-LAWN-1|Edging & trimming\nEXT-TRADE-LAWN-2|Blowing & cleanup\nEXT-TRADE-LAWN-3|Leaf removal\nEXT-TRADE-LAWN-4|Hedge trimming\nEXT-TRADE-LAWN-5|Weeding\nEXT-TRADE-LAWN-6|Mulch installation\nEXT-TRADE-LAWN-7|Yard cleanup\nEXT-TRADE-LAWN-8|Sod installation");
 libraryGroup("Construction & trades","Electrician","EXT-TRADE-ELECTRICAL-0|Electrical service call\nEXT-TRADE-ELECTRICAL-1|Troubleshooting visit\nEXT-TRADE-ELECTRICAL-2|Outlet replacement\nEXT-TRADE-ELECTRICAL-3|Switch replacement\nEXT-TRADE-ELECTRICAL-4|Light fixture installation\nEXT-TRADE-ELECTRICAL-5|Ceiling fan installation\nEXT-TRADE-ELECTRICAL-6|Circuit installation\nEXT-TRADE-ELECTRICAL-7|Panel service estimate\nEXT-TRADE-ELECTRICAL-8|Electrical maintenance");

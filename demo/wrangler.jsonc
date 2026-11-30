@@ -1,0 +1,37 @@
+// Cloudflare deployment for the NovaTek Business Management Platform (staging).
+// Build: npm ci && npm run build   ->  dist/server/index.js (Worker) + dist/client (static files)
+// Deploy: npx wrangler d1 migrations apply DB --remote && npx wrangler deploy
+// Secrets and settings (Stripe, Resend, Supabase, ...) are set in the Cloudflare dashboard,
+// never in this file. See .env.example for the names.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "novatek-platform-staging",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "dist/client",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "novatek-platform-staging",
+      "database_id": "5744dba8-5ebe-45fc-8d2b-a9c19abd0479",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  // Encrypted customer files (portal uploads, communication assets).
+  "r2_buckets": [
+    { "binding": "CASE_FILES", "bucket_name": "novatek-case-files-staging" }
+  ],
+  "vars": {
+    "AUTH_MODE": "supabase",
+    "STRIPE_MODE": "sandbox",
+    "EMAIL_DELIVERY_ENABLED": "false",
+    "BACKGROUND_JOBS_ENABLED": "false",
+    "OUTBOX_SCHEDULER_ENABLED": "false"
+  },
+  "observability": { "enabled": true }
+}

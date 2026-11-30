@@ -10,7 +10,7 @@ test('Multi-Services Company is selectable publicly and in business settings',()
 test('Multi-Services Company includes every owner route across other packages',()=>{
  const multi=resolvePackage('Multi-Services Company',{category:'Multi-Services Company'},'Owner');
  for(const industry of Object.keys(packages))for(const route of resolvePackage(industry,{},'Owner').routes)assert.ok(multi.routes.includes(route),industry+': '+route);
- for(const route of ['Cases','Immigration forms','Tax returns','Formation projects','NovaTek POS','Inventory','Customer portal','HR & People'])assert.ok(multi.routes.includes(route));
+ for(const route of ['Tax returns','Formation projects','NovaTek POS','Inventory','Customer portal','HR & People'])assert.ok(multi.routes.includes(route));
 });
 test('Combined package preserves staff and viewer route restrictions',()=>{
  const staff=resolvePackage('Multi-Services Company',{},'Staff'),viewer=resolvePackage('Multi-Services Company',{},'Viewer');

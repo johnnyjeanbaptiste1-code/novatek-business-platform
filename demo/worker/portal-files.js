@@ -1,5 +1,5 @@
 import {authenticatedUser} from './auth.js';
-import {seal,unseal,vaultReady,from64,to64} from './private-cases.js';
+import {seal,unseal,vaultReady,from64,to64} from './vault.js';
 import {screenUpload} from './upload-safety.js';
 import {renamedFileName} from '../dist/file-name-model.js';
 export async function portalFileList(env,owner,portal){const records=(await env.DB.prepare('SELECT id,portal,request,label,created FROM novatek_portal_files WHERE owner=?'+(portal?' AND portal=?':'')).bind(...(portal?[owner,portal]:[owner])).all()).results||[];return Promise.all(records.map(async r=>({id:r.id,portal:r.portal,request:r.request,created:r.created,name:await unseal(env,r.label,owner+':portal:'+r.id+':label')})))}

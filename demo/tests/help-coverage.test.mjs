@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
 import vm from 'node:vm';
 test('all top-level account and landing pages load help independently',()=>{
- for(const dir of ['dist','dist/landing'])for(const name of readdirSync(dir).filter(n=>n.endsWith('.html')&&n!=='best-immigration-engagement.html')){const html=readFileSync(dir+'/'+name,'utf8');assert.equal(html.split('src="/novatek-help-entry.js"').length-1,1,dir+'/'+name);}
+ for(const dir of ['dist','dist/landing'])for(const name of readdirSync(dir).filter(n=>n.endsWith('.html'))){const html=readFileSync(dir+'/'+name,'utf8');assert.equal(html.split('src="/novatek-help-entry.js"').length-1,1,dir+'/'+name);}
  assert.ok(readFileSync('dist/sw.js','utf8').includes("'./novatek-help-entry.js'"));
  assert.ok(!readFileSync('dist/workspace-entry.js','utf8').includes('mountNovaTekHelp'));
 });

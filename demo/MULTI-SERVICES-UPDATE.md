@@ -4,7 +4,7 @@ Added as a public business industry and category, with a fictional OnePoint Mult
 
 Platform selectors, business settings, demo gallery, package menus, catalog visibility, reporting scope and landing-page industry tabs recognize the category. Its menu package takes the union of existing business-package routes and catalog industries. Staff and viewer restrictions still apply; selecting a category does not grant server permissions or activate paid connections.
 
-Specialized service pages use their own industry records: Cases uses the non-lawyer immigration service overview; Tax returns uses tax records; Formation projects uses business startup records. New engagements created from those pages retain the corresponding industry. The combined document checklist covers existing service records across industries. Immigration document preparation can open directly from the combined workspace.
+Specialized service pages use their own industry records: Tax returns uses tax records; Formation projects uses business startup records. New engagements created from those pages retain the corresponding industry. The combined document checklist covers existing service records across industries.
 
 Validation: build and syntax checks passed. Five model tests passed, including coverage of all existing owner routes and retention of staff/viewer restrictions. Browser checks passed for landing tabs, category selection, catalogs, document preparation, tax engagement form, service overview, mobile bounds and page errors.
 

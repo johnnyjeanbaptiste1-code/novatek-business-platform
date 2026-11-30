@@ -65,12 +65,10 @@ test('profile picker is owner MFA only, minimizes data and isolates live billing
  assert.equal((await (await f.call('?picker=1&search=%25')).json()).businesses.length,0);assert.equal((await f.call('?profile=absent')).status,404);
  }finally{f.close()}});
 
-test('prefill keeps a private price confined to its business and never guesses between offers',async()=>{
- const {subscriberPlanChoices}=await import('../worker/subscriber-picker.js');const {planDraft,suggestedPrice}=await import('../dist/subscriber-prefill.js');
+test('no private prices remain: every business sees the same public plan choices',async()=>{
+ const {subscriberPlanChoices}=await import('../worker/subscriber-picker.js');const {suggestedPrice}=await import('../dist/subscriber-prefill.js');
  const own=subscriberPlanChoices({STRIPE_MODE:'live'},'e147d871-5e67-491a-b0db-77d407fd311b'),other=subscriberPlanChoices({STRIPE_MODE:'live'},'other');
- assert.equal(own.length,9);assert.equal(other.length,8);const offer=own.find(p=>p.private);assert.equal(offer.amount,500);assert.equal(offer.interval,'year');
- assert.equal(suggestedPrice(own,{status:'active',plan:'business',cycle:'year'}),null);
- const selected=suggestedPrice(other,{status:'active',plan:'business',cycle:'year'});assert.equal(selected.amount,139000);
- const draft=planDraft(offer,{storage:20,contacts:25000,ai:1500},{plan:'business',cycle:'year',period_end:2000000000,cancel_at_end:1});assert.match(draft.fees,/\$5.00 USD per year/);assert.match(draft.plan,/5 named users/);assert.match(draft.renewal,/Cancellation is scheduled/);assert.match(draft.limits,/20 GB/);
+ assert.equal(own.length,8);assert.equal(other.length,8);assert.equal(own.some(p=>p.private),false);
+ assert.equal(suggestedPrice(other,{status:'active',plan:'business',cycle:'year'}).amount,139000);
  assert.equal(suggestedPrice(other,{status:'canceled',plan:'business',cycle:'year'}),null);
 });

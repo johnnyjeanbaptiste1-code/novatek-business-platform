@@ -1,4 +1,3 @@
-import {serviceTerminology} from '../dist/service-terminology.js';
 import {billingCatalog} from './billing-environment.js';
 
 const clean=v=>typeof v==='string'?v.trim().slice(0,500):'';
@@ -25,6 +24,6 @@ export async function subscriberPicker(env,url){
  const sub=await exists(db,subTable)?await db.prepare('SELECT status,plan,cycle,period_end,cancel_at_end FROM '+subTable+' WHERE user_id=?').bind(id).first():null;
  const contact=await exists(db,contactTable)?await db.prepare('SELECT email FROM '+contactTable+' WHERE user_id=?').bind(id).first():null;
  const pending=await exists(db,checkoutTable)?await db.prepare('SELECT plan,cycle,expires FROM '+checkoutTable+' WHERE user_id=? AND expires>?').bind(id,Date.now()).first():null;
- const order={business:clean(p.legalName)||clean(p.business),address:['billingLine1','billingLine2','billingCity','billingRegion','billingPostal','billingCountry'].map(k=>clean(p[k])).filter(Boolean).join(', '),signer:clean(p.user),recipient:clean(contact?.email)||clean(p.email),industry:[serviceTerminology(clean(p.industry)),clean(p.category)].filter(Boolean).join(' · ')};
+ const order={business:clean(p.legalName)||clean(p.business),address:['billingLine1','billingLine2','billingCity','billingRegion','billingPostal','billingCountry'].map(k=>clean(p[k])).filter(Boolean).join(', '),signer:clean(p.user),recipient:clean(contact?.email)||clean(p.email),industry:[clean(p.industry),clean(p.category)].filter(Boolean).join(' · ')};
  return {id,order,industry:clean(p.industry),category:clean(p.category),emailSource:contact?'Verified billing account':'Business profile — confirm the signup email',subscription:sub,checkout:pending,prices:subscriberPlanChoices(env,id),mode:env.STRIPE_MODE||'unconfigured'};
 }

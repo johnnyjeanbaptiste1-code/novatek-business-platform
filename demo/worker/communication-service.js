@@ -1,7 +1,7 @@
 import {audienceReview,channels,personKey,estimateCampaign,phoneAddress} from '../dist/campaign-model.js';
 import {businessBranding} from './business-branding.js';
 import {customerReplyAddress} from './customer-reply-address.js';
-import {seal,unseal,vaultReady,from64} from './private-cases.js';
+import {seal,unseal,vaultReady,from64} from './vault.js';
 import {screenUpload} from './upload-safety.js';
 export const commJson=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json','Cache-Control':'no-store'}});
 export const commHash=async text=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text)))).map(x=>x.toString(16).padStart(2,'0')).join('');

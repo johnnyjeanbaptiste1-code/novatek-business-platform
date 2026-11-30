@@ -1,4 +1,3 @@
-import * as AdministrativeServiceModel from './administrative-service-model.js'; window.AdministrativeServiceModel=AdministrativeServiceModel;
 import * as RenewalModel from './renewal-model.js';window.RenewalModel=RenewalModel;
 import * as PosModel from './pos-model.js';window.PosModel=PosModel;
 import * as TaskGuideModel from './task-guide-model.js'; window.TaskGuideModel=TaskGuideModel;
@@ -6,13 +5,10 @@ import {platformBrand,platformWorkspace} from './platform-brand.js'; window.Nova
 import * as CatalogLookup from './catalog-lookup-model.js'; window.CatalogLookup=CatalogLookup;
 import * as CommTemplateLibrary from './communication-template-library.js'; window.CommTemplateLibrary=CommTemplateLibrary;
 import * as CampaignModel from './campaign-model.js'; window.CampaignModel=CampaignModel;
-import {serviceTerminology} from './service-terminology.js';window.nvServiceTerminology=serviceTerminology;
 import * as RealWorkspace from './real-workspace.js';window.RealWorkspace=RealWorkspace;
 import * as FileNames from './file-name-model.js';window.FileNames=FileNames;
 import * as PaymentMessages from './payment-message-model.js';window.PaymentMessages=PaymentMessages;
 import * as AskActions from './ask-actions-model.js';window.AskActions=AskActions;
-import * as ImmigrationDocuments from './immigration-documents-model.js';window.ImmigrationDocuments=ImmigrationDocuments;
-import * as ImmigrationWorkflow from './immigration-workflow-model.js';window.ImmigrationWorkflow=ImmigrationWorkflow;
 import * as DemoOfferings from './demo-offerings.js'; window.DemoOfferings=DemoOfferings;
 import * as TradeModel from './trade-model.js'; window.TradeModel=TradeModel;
 import * as MenuPackages from './menu-packages.js'; window.MenuPackages=MenuPackages;
@@ -23,7 +19,6 @@ import * as FulfillmentModel from './fulfillment-model.js';window.FulfillmentMod
 import * as ReconciliationSources from './reconciliation-sources.js';window.ReconciliationSources=ReconciliationSources;
 import * as StockAlerts from './stock-alert-model.js';window.StockAlerts=StockAlerts;
 import * as CashPlanning from './cash-planning-model.js'; window.CashPlanning=CashPlanning;
-import * as ImmigrationPDF from './immigration-pdf.js'; window.ImmigrationPDF=ImmigrationPDF;
 import * as ReconciliationModel from './reconciliation-model.js'; window.ReconciliationModel=ReconciliationModel;
 import * as ScenarioModel from './scenario-model.js'; window.ScenarioModel=ScenarioModel;
 import * as CommunicationsModel from './communications-model.js'; window.CommunicationsModel=CommunicationsModel;
@@ -40,8 +35,7 @@ import {configuration,authClient,authHeaders,profileRequest,signOut} from './aut
 import {clearAccountDevice,confirmDeviceSignOut,installDevicePrivacy} from './device-privacy.js';
 window.nvStorageKey=key=>key;
 window.nvSecurity=authClient;
-import * as ImmigrationModel from './immigration-model.js'; window.ImmigrationModel=ImmigrationModel;
-const scripts=['business-branding.js','workflow-language.js','usage-limits.js','message-languages.js','sync.js','offline.js','document-picker.js','messages.js','payment-message-ui.js','merchant-invoice-ui.js','receipt-print.js','greetings.js','address-search.js','onboarding.js','best-immigration-engagement.js','notifications.js','payment-recipients.js','customer-capture.js','immigration-forms.js','immigration-vault.js','immigration-documents.js','immigration-person-intake.js','file-management.js','reports.js','industry-library.js','barcode-scanner.js','catalog-import.js','catalog-autofill.js','landing/plans.js','billing.js','team-seats.js','mobile.js','business-directory.js','business-profile.js','review-actions.js','next-step.js','guardian-model.js','guardian.js','ask-actions.js','vendors.js','branches.js','branch-continuity.js','branch-workspace.js','branch-demo-charts.js','people.js','people-clock.js','source-details.js','flow-workspace.js','user-guide.js','workflow-efficiency.js','customer-workflows.js','experience.js','finance-workspace.js','scenario-analysis.js','stock-alerts.js','fulfillment.js','foundation-ui.js','operations-ui.js','journey-ui.js','start-workflow.js','daily-action.js','security-settings.js','input-pickers.js','reason-pickers.js','price-compare.js','demo-workspace.js','menu-package-ui.js','trade-ui.js','category-ui.js','demo-offerings-ui.js','nonprofit-ui.js','communications.js','communication-suite.js','share-communications.js','task-guide.js','pos.js','restaurant.js','pos-terminal.js','renewals.js','administrative-service-ui.js','app.js'];
+const scripts=['business-branding.js','workflow-language.js','usage-limits.js','message-languages.js','sync.js','offline.js','document-picker.js','messages.js','payment-message-ui.js','merchant-invoice-ui.js','receipt-print.js','greetings.js','address-search.js','onboarding.js','notifications.js','payment-recipients.js','customer-capture.js','file-management.js','reports.js','industry-library.js','barcode-scanner.js','catalog-import.js','catalog-autofill.js','landing/plans.js','billing.js','team-seats.js','mobile.js','business-directory.js','business-profile.js','review-actions.js','next-step.js','guardian-model.js','guardian.js','ask-actions.js','vendors.js','branches.js','branch-continuity.js','branch-workspace.js','branch-demo-charts.js','people.js','people-clock.js','source-details.js','flow-workspace.js','user-guide.js','workflow-efficiency.js','customer-workflows.js','experience.js','finance-workspace.js','scenario-analysis.js','stock-alerts.js','fulfillment.js','foundation-ui.js','operations-ui.js','journey-ui.js','start-workflow.js','daily-action.js','security-settings.js','input-pickers.js','reason-pickers.js','price-compare.js','demo-workspace.js','menu-package-ui.js','trade-ui.js','category-ui.js','demo-offerings-ui.js','nonprofit-ui.js','communications.js','communication-suite.js','share-communications.js','task-guide.js','pos.js','restaurant.js','pos-terminal.js','renewals.js','app.js'];
 async function load(){const hints=scripts.map(src=>{const link=document.createElement('link');link.rel='preload';link.as='script';link.href=src;document.head.append(link);return link});try{for(const src of scripts)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>reject(new Error('Workspace file could not load: '+src));document.body.append(s)})}finally{hints.forEach(link=>link.remove())}}
 window.nvTrustedOfflineStatus=()=>readTrustedDevice(localStorage)?.user.id===window.nvAccount?.user.id;
 window.nvDisableTrustedOffline=()=>clearTrustedDevice(localStorage);
@@ -66,7 +60,7 @@ async function openOffline(account){
  await load();
  installDevicePrivacy(account.user.id,window.nvSignOut);
 }
-function enableFictionalDemo(){window.nvDemoOnly=true;window.nvAccount=null;window.nvStorageKey=key=>'novatek-fictional-demo:'+key;const originalFetch=window.fetch.bind(window);window.fetch=(input,options)=>{const u=new URL(typeof input==='string'?input:input.url,location.href);if(u.origin===location.origin&&u.pathname.startsWith('/api/')&&!(u.pathname==='/api/immigration/forms'&&(!options?.method||options.method==='GET')))return Promise.resolve(new Response(JSON.stringify({error:'Fictional demo: external operations are disabled.'}),{status:403,headers:{'Content-Type':'application/json'}}));return originalFetch(input,options)}}
+function enableFictionalDemo(){window.nvDemoOnly=true;window.nvAccount=null;window.nvStorageKey=key=>'novatek-fictional-demo:'+key;const originalFetch=window.fetch.bind(window);window.fetch=(input,options)=>{const u=new URL(typeof input==='string'?input:input.url,location.href);if(u.origin===location.origin&&u.pathname.startsWith('/api/'))return Promise.resolve(new Response(JSON.stringify({error:'Fictional demo: external operations are disabled.'}),{status:403,headers:{'Content-Type':'application/json'}}));return originalFetch(input,options)}}
 try{
  if(new URLSearchParams(location.search).get('demo')==='1'){const demoParams=new URLSearchParams(location.search);enableFictionalDemo();await load();const requestedIndustry=demoParams.get('industry');const requestedDemo=DemoOfferings.publicOfferingById(requestedIndustry);if(requestedDemo){window.nvChooseDemo(requestedDemo.id);const destination=demoParams.get('view');window.navigate(destination&&window.nvMenuAllows(destination)?destination:'More')}else if(requestedIndustry){window.nvDemoGallery()}else if(new URLSearchParams(location.search).get('choose')==='1')window.nvDemoGallery();}else{
  let tabAccount=readOfflineSession(sessionStorage),trustedAccount=readTrustedDevice(localStorage);
